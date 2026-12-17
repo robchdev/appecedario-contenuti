@@ -1,0 +1,1561 @@
+{
+ "id": "tre-porcellini",
+ "version": 1,
+ "kind": "fairy",
+ "free": false,
+ "title": {
+  "it": "I tre porcellini",
+  "en": "The Three Little Pigs"
+ },
+ "credits": {
+  "it": "Dalla fiaba popolare inglese.",
+  "en": "From the English folk tale."
+ },
+ "cover": "cover.webp",
+ "scenes": [
+  {
+   "id": "01",
+   "layers": [
+    {
+     "image": "scenes/01/back.webp",
+     "depth": 0.3
+    },
+    {
+     "image": "scenes/01/back2.webp",
+     "depth": 0.3,
+     "hidden": true
+    }
+   ],
+   "audio": {
+    "it": "audio/it/01.m4a",
+    "en": "audio/en/01.m4a"
+   },
+   "text": {
+    "it": [
+     {
+      "t": "C'erano una volta tre porcellini, tre fratellini rosa e paffuti che vivevano con la loro mamma in una casetta ai margini di un grande prato verde.",
+      "start": 0.6,
+      "end": 10.22
+     },
+     {
+      "t": "I tre fratellini passavano le giornate a correre tra i fiori, a rotolarsi nel fango fresco e a cantare la loro canzoncina preferita: \"Tra-la-la, tra-la-la, che bella giornata sarà!\"",
+      "start": 10.67,
+      "end": 22.32
+     },
+     {
+      "t": "Un mattino d'estate la mamma li chiamò tutti intorno a sé e disse: \"Siete diventati grandi, piccoli miei.",
+      "start": 22.77,
+      "end": 29.8
+     },
+     {
+      "t": "È ora che ognuno di voi costruisca la sua casetta.\"",
+      "start": 30.25,
+      "end": 34.1
+     },
+     {
+      "t": "Diede a ciascuno un sacchetto con il pranzo, li baciò uno a uno sul musetto e li salutò con la zampetta.",
+      "start": 34.55,
+      "end": 41.35
+     },
+     {
+      "t": "I tre porcellini si presero per mano e partirono trotterellando lungo il sentiero, con il sole che splendeva alto e gli uccellini che cantavano tra gli alberi.",
+      "start": 41.8,
+      "end": 52.02
+     },
+     {
+      "t": "\"Costruiremo tre casette bellissime!\", disse il primo.",
+      "start": 52.47,
+      "end": 56.42
+     },
+     {
+      "t": "\"E giocheremo tutto il giorno!\", disse il secondo.",
+      "start": 56.87,
+      "end": 60.42
+     },
+     {
+      "t": "\"E staremo sempre vicini!\", disse il terzo, che era il più saggio dei tre.",
+      "start": 60.87,
+      "end": 65.62
+     },
+     {
+      "t": "Lungo la strada incontrarono un coniglietto bianco che rosicchiava una carota.",
+      "start": 66.07,
+      "end": 71.45
+     },
+     {
+      "t": "\"Buongiorno!\", dissero i porcellini.",
+      "start": 71.9,
+      "end": 74.8
+     },
+     {
+      "t": "\"Dove andate con quei sacchetti?\"",
+      "start": 75.25,
+      "end": 78.22
+     },
+     {
+      "t": "\"A costruire le nostre casette!\", risposero loro, e il coniglietto li salutò muovendo le lunghe orecchie.",
+      "start": 78.67,
+      "end": 85.45
+     },
+     {
+      "t": "Poi i tre fratellini si sedettero all'ombra di una grande quercia e mangiarono il pranzo preparato dalla mamma: pane fresco, mele rosse e una fetta di torta dolce.",
+      "start": 85.9,
+      "end": 96.27,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "\"Che buona!\", dissero leccandosi i baffi.",
+      "start": 96.72,
+      "end": 99.8
+     },
+     {
+      "t": "Dopo essersi riposati un pochino, ripartirono trotterellando e cantando, perché ognuno aveva già in mente la sua casetta.",
+      "start": 100.25,
+      "end": 108.5
+     }
+    ],
+    "en": [
+     {
+      "t": "Once upon a time there were three little pigs, three pink and chubby brothers who lived with their mother in a cottage at the edge of a big green meadow.",
+      "start": 0.6,
+      "end": 10.42
+     },
+     {
+      "t": "The three brothers spent their days running among the flowers, rolling in the cool mud and singing their favourite little song: \"Tra-la-la, tra-la-la, what a lovely day this will be!\"",
+      "start": 10.87,
+      "end": 22.27
+     },
+     {
+      "t": "One summer morning their mother called them all around her and said: \"You have grown big, my little ones.",
+      "start": 22.72,
+      "end": 29.38
+     },
+     {
+      "t": "It is time for each of you to build his own little house.\"",
+      "start": 29.82,
+      "end": 33.7
+     },
+     {
+      "t": "She gave each of them a bag with lunch, kissed them one by one on their snouts, and waved goodbye with her trotter.",
+      "start": 34.15,
+      "end": 41.32
+     },
+     {
+      "t": "The three little pigs held hands and trotted off down the path, with the sun shining high and the birds singing in the trees.",
+      "start": 41.77,
+      "end": 49.85
+     },
+     {
+      "t": "\"We will build three beautiful houses!\" said the first.",
+      "start": 50.3,
+      "end": 54.12
+     },
+     {
+      "t": "\"And we will play all day!\" said the second.",
+      "start": 54.57,
+      "end": 57.82
+     },
+     {
+      "t": "\"And we will always stay close together!\" said the third, who was the wisest of the three.",
+      "start": 58.27,
+      "end": 64.0
+     },
+     {
+      "t": "Along the way they met a white bunny munching a carrot.",
+      "start": 64.45,
+      "end": 68.08
+     },
+     {
+      "t": "\"Good morning!\" said the little pigs.",
+      "start": 68.53,
+      "end": 71.12
+     },
+     {
+      "t": "\"Where are you going with those bags?\"",
+      "start": 71.58,
+      "end": 74.05
+     },
+     {
+      "t": "\"To build our own houses!\" they answered, and the bunny waved goodbye with his long ears.",
+      "start": 74.5,
+      "end": 80.55
+     },
+     {
+      "t": "Then the three brothers sat down in the shade of a great oak tree and ate the lunch their mother had made: fresh bread, red apples and a slice of sweet cake.",
+      "start": 81.0,
+      "end": 91.0,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "\"How yummy!\" they said, licking their whiskers.",
+      "start": 91.45,
+      "end": 94.75
+     },
+     {
+      "t": "After resting a little while, they trotted off again, singing, because each of them already had his own little house in mind.",
+      "start": 95.2,
+      "end": 103.1
+     }
+    ]
+   },
+   "camera": {
+    "type": "kenburns",
+    "from": {
+     "scale": 1.0,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.12,
+     "x": 0,
+     "y": -0.03
+    }
+   }
+  },
+  {
+   "id": "02",
+   "layers": [
+    {
+     "image": "scenes/02/back.webp",
+     "depth": 0.3
+    },
+    {
+     "image": "scenes/02/back2.webp",
+     "depth": 0.3,
+     "hidden": true
+    }
+   ],
+   "audio": {
+    "it": "audio/it/02.m4a",
+    "en": "audio/en/02.m4a"
+   },
+   "text": {
+    "it": [
+     {
+      "t": "Il primo porcellino aveva tanta voglia di andare a giocare, così costruì la sua casetta in fretta e furia con tanta paglia dorata.",
+      "start": 0.6,
+      "end": 9.1
+     },
+     {
+      "t": "Legò i fasci con lo spago, fece un tetto tutto giallo e in un attimo ebbe finito.",
+      "start": 9.55,
+      "end": 15.07
+     },
+     {
+      "t": "\"Ecco la mia casetta di paglia!\", disse tutto contento, e corse a ballare nel prato.",
+      "start": 15.52,
+      "end": 21.0
+     },
+     {
+      "t": "Ma dal bosco vicino arrivava un lupo grande e affamato, con il pelo grigio e la coda lunga.",
+      "start": 21.45,
+      "end": 27.77
+     },
+     {
+      "t": "Bussò alla porticina di paglia e disse con voce bassa: \"Porcellino, porcellino, fammi entrare!\"",
+      "start": 28.23,
+      "end": 34.77
+     },
+     {
+      "t": "Il porcellino rispose tremando: \"No, no, no, per i peli del mio mento mento!\"",
+      "start": 35.23,
+      "end": 40.33
+     },
+     {
+      "t": "E il lupo disse: \"Allora soffierò e soffierò, e la tua casetta butterò giù!\"",
+      "start": 40.77,
+      "end": 46.1
+     },
+     {
+      "t": "Fece un gran respiro e soffiò: \"Fiuuu!\"",
+      "start": 46.55,
+      "end": 49.9
+     },
+     {
+      "t": "La paglia volò via da tutte le parti, e la casetta crollò.",
+      "start": 50.35,
+      "end": 54.62
+     },
+     {
+      "t": "Ma il porcellino fu svelto svelto: corse più veloce del vento fino alla casetta di legno di suo fratello, e il lupo restò lì, con un muso lungo lungo.",
+      "start": 55.07,
+      "end": 64.77
+     },
+     {
+      "t": "Il porcellino bussò forte alla porta di legno: toc, toc, toc!",
+      "start": 65.22,
+      "end": 69.67
+     },
+     {
+      "t": "\"Fratellino, aprimi presto!",
+      "start": 70.12,
+      "end": 72.83
+     },
+     {
+      "t": "Il lupo ha buttato giù la mia casetta!\"",
+      "start": 73.28,
+      "end": 76.4
+     },
+     {
+      "t": "Il secondo porcellino aprì subito la porta e lo abbracciò forte forte.",
+      "start": 76.85,
+      "end": 81.9
+     },
+     {
+      "t": "\"Non aver paura\", gli disse.",
+      "start": 82.35,
+      "end": 84.9
+     },
+     {
+      "t": "\"Resta qui con me, la mia casetta è più forte!\"",
+      "start": 85.35,
+      "end": 89.0
+     },
+     {
+      "t": "I due fratellini si strinsero vicini vicini e guardarono dalla finestrella: fuori il lupo sbuffava, si leccava i baffi e già pensava alla prossima casetta da buttare giù.",
+      "start": 89.45,
+      "end": 100.67,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     }
+    ],
+    "en": [
+     {
+      "t": "The first little pig was in such a hurry to go and play that he built his house very quickly out of golden straw.",
+      "start": 0.6,
+      "end": 8.4
+     },
+     {
+      "t": "He tied the bundles with string, made a roof all yellow, and in no time he was done.",
+      "start": 8.85,
+      "end": 14.43
+     },
+     {
+      "t": "\"Here is my straw house!\" he said, very pleased, and ran off to dance in the meadow.",
+      "start": 14.88,
+      "end": 20.75
+     },
+     {
+      "t": "But from the nearby wood came a big hungry wolf, with grey fur and a long tail.",
+      "start": 21.2,
+      "end": 26.88
+     },
+     {
+      "t": "He knocked on the little straw door and said in a low voice: \"Little pig, little pig, let me come in!\"",
+      "start": 27.32,
+      "end": 34.0
+     },
+     {
+      "t": "The little pig answered, trembling: \"No, no, no, by the hairs on my chinny chin chin!\"",
+      "start": 34.45,
+      "end": 40.4
+     },
+     {
+      "t": "And the wolf said: \"Then I will huff and I will puff, and I will blow your house down!\"",
+      "start": 40.85,
+      "end": 46.43
+     },
+     {
+      "t": "He took a huge breath and blew: \"Whoooosh!\"",
+      "start": 46.88,
+      "end": 50.05
+     },
+     {
+      "t": "The straw flew away in every direction, and the house fell down.",
+      "start": 50.5,
+      "end": 54.95
+     },
+     {
+      "t": "But the little pig was quick, quick: he ran faster than the wind to his brother's wooden house, and the wolf was left there with a very long face.",
+      "start": 55.4,
+      "end": 64.72
+     },
+     {
+      "t": "The little pig knocked hard on the wooden door: knock, knock, knock!",
+      "start": 65.17,
+      "end": 69.77
+     },
+     {
+      "t": "\"Brother, open up quickly!",
+      "start": 70.22,
+      "end": 72.55
+     },
+     {
+      "t": "The wolf has blown my house down!\"",
+      "start": 73.0,
+      "end": 75.47
+     },
+     {
+      "t": "The second little pig opened the door at once and hugged him very tight.",
+      "start": 75.92,
+      "end": 80.55
+     },
+     {
+      "t": "\"Don't be afraid,\" he told him.",
+      "start": 81.0,
+      "end": 83.65
+     },
+     {
+      "t": "\"Stay here with me, my house is stronger!\"",
+      "start": 84.1,
+      "end": 87.1
+     },
+     {
+      "t": "The two brothers huddled close together and peeked out of the little window: outside, the wolf was huffing, licking his whiskers and already thinking about the next house to blow down.",
+      "start": 87.55,
+      "end": 99.05,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     }
+    ]
+   },
+   "camera": {
+    "type": "kenburns",
+    "from": {
+     "scale": 1.1,
+     "x": -0.03,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.1,
+     "x": 0.03,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "03",
+   "layers": [
+    {
+     "image": "scenes/03/back.webp",
+     "depth": 0.3
+    },
+    {
+     "image": "scenes/03/back2.webp",
+     "depth": 0.3,
+     "hidden": true
+    }
+   ],
+   "audio": {
+    "it": "audio/it/03.m4a",
+    "en": "audio/en/03.m4a"
+   },
+   "text": {
+    "it": [
+     {
+      "t": "Il secondo porcellino aveva costruito la sua casetta con assi di legno, perché anche lui voleva finire presto e andare a giocare con la palla.",
+      "start": 0.6,
+      "end": 9.82
+     },
+     {
+      "t": "Quando il fratellino arrivò tutto trafelato, lo fece entrare subito e chiuse la porta con il chiavistello.",
+      "start": 10.27,
+      "end": 17.25
+     },
+     {
+      "t": "\"Non aver paura\", gli disse.",
+      "start": 17.7,
+      "end": 20.25
+     },
+     {
+      "t": "\"La mia casetta di legno è forte!\"",
+      "start": 20.7,
+      "end": 23.7
+     },
+     {
+      "t": "Ma dopo poco si sentì bussare: toc, toc, toc.",
+      "start": 24.15,
+      "end": 27.82
+     },
+     {
+      "t": "Era il lupo, che aveva seguito le loro orme.",
+      "start": 28.27,
+      "end": 31.57
+     },
+     {
+      "t": "\"Porcellini, porcellini, fatemi entrare!\", ringhiò.",
+      "start": 32.02,
+      "end": 35.7
+     },
+     {
+      "t": "\"No, no, no, per i peli del nostro mento mento!\", risposero i due fratellini con la voce che tremava.",
+      "start": 36.15,
+      "end": 42.73
+     },
+     {
+      "t": "\"Allora soffierò e soffierò, e la vostra casetta butterò giù!\", disse il lupo.",
+      "start": 43.17,
+      "end": 48.52
+     },
+     {
+      "t": "Gonfiò le guance e soffiò con tutta la sua forza: \"Fiuuu!",
+      "start": 48.97,
+      "end": 53.3
+     },
+     {
+      "t": "Fiuuu!\"",
+      "start": 53.75,
+      "end": 55.12
+     },
+     {
+      "t": "Le assi di legno scricchiolarono, crac, crac, e la casetta crollò.",
+      "start": 55.57,
+      "end": 60.07
+     },
+     {
+      "t": "Ma i due porcellini furono svelti svelti: si presero per mano e corsero più veloci del vento fino alla casetta di mattoni del loro fratello grande, mentre il lupo restava indietro a sbuffare.",
+      "start": 60.52,
+      "end": 72.97
+     },
+     {
+      "t": "Corsero attraverso il prato, saltarono sopra una pozzanghera, splash!, e arrivarono davanti alla porta rossa senza più fiato.",
+      "start": 73.42,
+      "end": 81.8,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "\"Fratellone, aiutaci!\", gridarono bussando forte.",
+      "start": 82.25,
+      "end": 86.1
+     },
+     {
+      "t": "Il terzo porcellino li fece entrare in un attimo e sprangò la porta.",
+      "start": 86.55,
+      "end": 91.4
+     },
+     {
+      "t": "Dentro la casetta profumava di buono: sul fuoco bolliva una pentola di zuppa.",
+      "start": 91.85,
+      "end": 97.38
+     },
+     {
+      "t": "\"Sedetevi qui\", disse il fratello grande, \"e non abbiate paura.",
+      "start": 97.82,
+      "end": 102.07
+     },
+     {
+      "t": "La mia casetta è di mattoni, e nessun lupo potrà mai buttarla giù.\"",
+      "start": 102.52,
+      "end": 107.25
+     }
+    ],
+    "en": [
+     {
+      "t": "The second little pig had built his house out of wooden planks, because he too wanted to finish quickly and go and play ball.",
+      "start": 0.6,
+      "end": 8.72
+     },
+     {
+      "t": "When his little brother arrived all out of breath, he let him in at once and bolted the door.",
+      "start": 9.17,
+      "end": 14.95
+     },
+     {
+      "t": "\"Don't be afraid,\" he told him.",
+      "start": 15.4,
+      "end": 18.05
+     },
+     {
+      "t": "\"My wooden house is strong!\"",
+      "start": 18.5,
+      "end": 20.68
+     },
+     {
+      "t": "But soon there came a knock: knock, knock, knock.",
+      "start": 21.12,
+      "end": 24.55
+     },
+     {
+      "t": "It was the wolf, who had followed their footprints.",
+      "start": 25.0,
+      "end": 28.27
+     },
+     {
+      "t": "\"Little pigs, little pigs, let me come in!\" he growled.",
+      "start": 28.73,
+      "end": 32.48
+     },
+     {
+      "t": "\"No, no, no, by the hairs on our chinny chin chins!\" answered the two brothers in trembling voices.",
+      "start": 32.93,
+      "end": 39.85
+     },
+     {
+      "t": "\"Then I will huff and I will puff, and I will blow your house down!\" said the wolf.",
+      "start": 40.3,
+      "end": 45.4
+     },
+     {
+      "t": "He puffed out his cheeks and blew with all his might: \"Whoooosh!",
+      "start": 45.85,
+      "end": 49.83
+     },
+     {
+      "t": "Whoooosh!\"",
+      "start": 50.27,
+      "end": 51.85
+     },
+     {
+      "t": "The wooden planks creaked, crack, crack, and the house fell down.",
+      "start": 52.3,
+      "end": 56.5
+     },
+     {
+      "t": "But the two little pigs were quick, quick: they held hands and ran faster than the wind to their big brother's brick house, while the wolf was left behind, huffing and puffing.",
+      "start": 56.95,
+      "end": 68.12
+     },
+     {
+      "t": "They ran across the meadow, jumped over a puddle, splash!, and reached the red door quite out of breath.",
+      "start": 68.57,
+      "end": 75.2,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "\"Big brother, help us!\" they shouted, knocking hard.",
+      "start": 75.65,
+      "end": 79.35
+     },
+     {
+      "t": "The third little pig let them in in a flash and bolted the door.",
+      "start": 79.8,
+      "end": 84.25
+     },
+     {
+      "t": "Inside, the house smelled delicious: a pot of soup was bubbling on the fire.",
+      "start": 84.7,
+      "end": 90.12
+     },
+     {
+      "t": "\"Sit down here,\" said the big brother, \"and don't be afraid.",
+      "start": 90.58,
+      "end": 94.62
+     },
+     {
+      "t": "My house is made of bricks, and no wolf will ever blow it down.\"",
+      "start": 95.08,
+      "end": 99.55
+     }
+    ]
+   },
+   "camera": {
+    "type": "kenburns",
+    "from": {
+     "scale": 1.0,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.12,
+     "x": 0,
+     "y": -0.03
+    }
+   }
+  },
+  {
+   "id": "04",
+   "layers": [
+    {
+     "image": "scenes/04/back.webp",
+     "depth": 0.3
+    },
+    {
+     "image": "scenes/04/back2.webp",
+     "depth": 0.3,
+     "hidden": true
+    }
+   ],
+   "audio": {
+    "it": "audio/it/04.m4a",
+    "en": "audio/en/04.m4a"
+   },
+   "text": {
+    "it": [
+     {
+      "t": "Il terzo porcellino, il più saggio, aveva lavorato tutto il giorno con pazienza.",
+      "start": 0.6,
+      "end": 6.15
+     },
+     {
+      "t": "Aveva messo un mattone sopra l'altro, con tanto cemento, e aveva fatto una casetta rossa e forte, con una porta robusta e un grande camino sul tetto.",
+      "start": 6.6,
+      "end": 16.3
+     },
+     {
+      "t": "Quando i due fratellini arrivarono correndo, li abbracciò e disse: \"Entrate, entrate!",
+      "start": 16.75,
+      "end": 22.65
+     },
+     {
+      "t": "Qui siamo al sicuro.\"",
+      "start": 23.1,
+      "end": 25.38
+     },
+     {
+      "t": "Chiuse la porta con tre giri di chiave e tutti e tre guardarono fuori dalla finestrella.",
+      "start": 25.83,
+      "end": 31.93
+     },
+     {
+      "t": "Il lupo arrivò sbuffando e bussò forte: toc, toc, toc!",
+      "start": 32.38,
+      "end": 36.48
+     },
+     {
+      "t": "\"Porcellini, porcellini, fatemi entrare!\"",
+      "start": 36.92,
+      "end": 40.4
+     },
+     {
+      "t": "\"No, no, no, per i peli del nostro mento mento!\", risposero i tre fratellini insieme, stavolta con la voce forte.",
+      "start": 40.85,
+      "end": 48.27
+     },
+     {
+      "t": "\"Allora soffierò e soffierò, e la vostra casetta butterò giù!\"",
+      "start": 48.72,
+      "end": 53.37
+     },
+     {
+      "t": "Il lupo gonfiò le guance più che poté e soffiò: \"Fiuuu!\"",
+      "start": 53.82,
+      "end": 57.97
+     },
+     {
+      "t": "Poi ancora: \"Fiuuu!",
+      "start": 58.42,
+      "end": 60.62
+     },
+     {
+      "t": "Fiuuu!\"",
+      "start": 61.07,
+      "end": 62.45
+     },
+     {
+      "t": "Ma la casetta di mattoni non si mosse nemmeno un pochino.",
+      "start": 62.9,
+      "end": 66.92
+     },
+     {
+      "t": "E dentro i tre porcellini ridevano e cantavano: \"Tra-la-la, tra-la-la, il lupo non ci prenderà!\"",
+      "start": 67.38,
+      "end": 73.45
+     },
+     {
+      "t": "Il lupo soffiò una volta, soffiò due volte, soffiò tre volte, finché diventò tutto rosso e gli girava la testa.",
+      "start": 73.9,
+      "end": 81.2
+     },
+     {
+      "t": "Poi si sedette sull'erba, stanco morto, e si asciugò il sudore dalla fronte.",
+      "start": 81.65,
+      "end": 86.98,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "\"Questa casetta è dura come una roccia!\", brontolò.",
+      "start": 87.43,
+      "end": 91.2
+     },
+     {
+      "t": "Ma i porcellini non lo prendevano in giro: sparecchiarono il tavolo, lavarono le scodelle e prepararono tre lettini morbidi.",
+      "start": 91.65,
+      "end": 100.0
+     },
+     {
+      "t": "Fuori il cielo diventava rosa, e il lupo, ancora seduto sull'erba, cominciava a pensare a un altro piano per entrare.",
+      "start": 100.45,
+      "end": 108.38
+     }
+    ],
+    "en": [
+     {
+      "t": "The third little pig, the wisest one, had worked all day long with patience.",
+      "start": 0.6,
+      "end": 5.92
+     },
+     {
+      "t": "He had laid one brick upon another, with plenty of cement, and had built a strong red house, with a sturdy door and a big chimney on the roof.",
+      "start": 6.38,
+      "end": 15.53
+     },
+     {
+      "t": "When his two brothers came running, he hugged them and said: \"Come in, come in!",
+      "start": 15.97,
+      "end": 21.02
+     },
+     {
+      "t": "Here we are safe.\"",
+      "start": 21.48,
+      "end": 23.38
+     },
+     {
+      "t": "He locked the door with three turns of the key, and all three of them peeked out of the little window.",
+      "start": 23.83,
+      "end": 29.7
+     },
+     {
+      "t": "The wolf arrived panting and knocked hard: knock, knock, knock!",
+      "start": 30.15,
+      "end": 34.6
+     },
+     {
+      "t": "\"Little pigs, little pigs, let me come in!\"",
+      "start": 35.05,
+      "end": 38.15
+     },
+     {
+      "t": "\"No, no, no, by the hairs on our chinny chin chins!\" answered the three brothers together, this time in loud voices.",
+      "start": 38.6,
+      "end": 46.35
+     },
+     {
+      "t": "\"Then I will huff and I will puff, and I will blow your house down!\"",
+      "start": 46.8,
+      "end": 51.1
+     },
+     {
+      "t": "The wolf puffed out his cheeks as much as he could and blew: \"Whoooosh!\"",
+      "start": 51.55,
+      "end": 56.12
+     },
+     {
+      "t": "Then again: \"Whoooosh!",
+      "start": 56.57,
+      "end": 58.97
+     },
+     {
+      "t": "Whoooosh!\"",
+      "start": 59.42,
+      "end": 61.0
+     },
+     {
+      "t": "But the brick house did not move, not even a tiny bit.",
+      "start": 61.45,
+      "end": 65.2
+     },
+     {
+      "t": "And inside, the three little pigs laughed and sang: \"Tra-la-la, tra-la-la, the wolf will never catch us!\"",
+      "start": 65.65,
+      "end": 72.67
+     },
+     {
+      "t": "The wolf blew once, he blew twice, he blew three times, until he turned all red and his head was spinning.",
+      "start": 73.12,
+      "end": 80.47
+     },
+     {
+      "t": "Then he sat down on the grass, dead tired, and wiped the sweat from his brow.",
+      "start": 80.92,
+      "end": 86.07,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "\"This house is as hard as a rock!\" he grumbled.",
+      "start": 86.52,
+      "end": 90.07
+     },
+     {
+      "t": "But the little pigs did not tease him: they cleared the table, washed the bowls and got three soft little beds ready.",
+      "start": 90.52,
+      "end": 97.97
+     },
+     {
+      "t": "Outside, the sky was turning pink, and the wolf, still sitting on the grass, was starting to think of another plan to get inside.",
+      "start": 98.42,
+      "end": 107.02
+     }
+    ]
+   },
+   "camera": {
+    "type": "kenburns",
+    "from": {
+     "scale": 1.1,
+     "x": -0.03,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.1,
+     "x": 0.03,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "05",
+   "layers": [
+    {
+     "image": "scenes/05/back.webp",
+     "depth": 0.3
+    },
+    {
+     "image": "scenes/05/back2.webp",
+     "depth": 0.3,
+     "hidden": true
+    }
+   ],
+   "audio": {
+    "it": "audio/it/05.m4a",
+    "en": "audio/en/05.m4a"
+   },
+   "text": {
+    "it": [
+     {
+      "t": "Il lupo era furioso.",
+      "start": 0.6,
+      "end": 2.98
+     },
+     {
+      "t": "Girò intorno alla casetta una volta, due volte, tre volte, cercando un modo per entrare.",
+      "start": 3.43,
+      "end": 9.25
+     },
+     {
+      "t": "Provò a spingere la porta, ma era chiusa bene.",
+      "start": 9.7,
+      "end": 13.18
+     },
+     {
+      "t": "Provò a guardare dalla finestra, ma le imposte erano serrate.",
+      "start": 13.63,
+      "end": 18.08
+     },
+     {
+      "t": "Allora alzò gli occhi e vide il camino sul tetto.",
+      "start": 18.53,
+      "end": 22.25
+     },
+     {
+      "t": "\"Ah!\", pensò.",
+      "start": 22.7,
+      "end": 24.35
+     },
+     {
+      "t": "\"Scenderò dal camino e li prenderò!\"",
+      "start": 24.8,
+      "end": 27.83
+     },
+     {
+      "t": "Cominciò ad arrampicarsi sul muro, grattando con le unghie: gratta, gratta, gratta.",
+      "start": 28.28,
+      "end": 33.78
+     },
+     {
+      "t": "I tre porcellini, dentro, sentirono dei passettini sul tetto: tic, tic, tic.",
+      "start": 34.23,
+      "end": 39.48
+     },
+     {
+      "t": "Il fratello più saggio sorrise e sussurrò: \"Ho un'idea!\"",
+      "start": 39.93,
+      "end": 44.05
+     },
+     {
+      "t": "Prese la pentola più grande che aveva, la riempì d'acqua tiepida che scaldava sul fuoco e la mise proprio sotto il camino.",
+      "start": 44.5,
+      "end": 52.5
+     },
+     {
+      "t": "\"Presto\", disse piano ai fratellini, \"nascondiamoci dietro il tavolo e stiamo zitti zitti.\"",
+      "start": 52.95,
+      "end": 59.15
+     },
+     {
+      "t": "E il lupo, sul tetto, si preparava a scendere, senza sapere che sotto di lui c'era una bella sorpresa.",
+      "start": 59.6,
+      "end": 66.25
+     },
+     {
+      "t": "Intanto i tre porcellini trattenevano il fiato: si tenevano per mano e guardavano la pentola che fumava piano.",
+      "start": 66.7,
+      "end": 74.45,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "\"Zitti\", sussurrò il fratello grande, \"e non abbiate paura.\"",
+      "start": 74.9,
+      "end": 78.95
+     },
+     {
+      "t": "Il lupo infilò prima una zampa nel camino, poi l'altra, e cominciò a calarsi piano piano, tutto contento.",
+      "start": 79.4,
+      "end": 86.33
+     },
+     {
+      "t": "\"Questi porcellini non sanno che furbo sono!\", pensava ridendo tra sé, mentre la fuliggine gli faceva venire voglia di starnutire: \"Etci... etci...!\"",
+      "start": 86.78,
+      "end": 95.98
+     }
+    ],
+    "en": [
+     {
+      "t": "The wolf was furious.",
+      "start": 0.6,
+      "end": 2.7
+     },
+     {
+      "t": "He walked round the house once, twice, three times, looking for a way in.",
+      "start": 3.15,
+      "end": 8.07
+     },
+     {
+      "t": "He tried to push the door, but it was firmly shut.",
+      "start": 8.53,
+      "end": 11.85
+     },
+     {
+      "t": "He tried to look through the window, but the shutters were closed tight.",
+      "start": 12.3,
+      "end": 16.68
+     },
+     {
+      "t": "Then he looked up and saw the chimney on the roof.",
+      "start": 17.12,
+      "end": 20.3
+     },
+     {
+      "t": "\"Aha!\" he thought.",
+      "start": 20.75,
+      "end": 22.8
+     },
+     {
+      "t": "\"I will climb down the chimney and catch them!\"",
+      "start": 23.25,
+      "end": 26.23
+     },
+     {
+      "t": "He started climbing up the wall, scratching with his claws: scratch, scratch, scratch.",
+      "start": 26.68,
+      "end": 32.33
+     },
+     {
+      "t": "The three little pigs, inside, heard tiny footsteps on the roof: pit, pat, pit.",
+      "start": 32.77,
+      "end": 38.45
+     },
+     {
+      "t": "The wisest brother smiled and whispered: \"I have an idea!\"",
+      "start": 38.9,
+      "end": 43.25
+     },
+     {
+      "t": "He took the biggest pot he had, filled it with warm water that was heating on the fire, and placed it right under the chimney.",
+      "start": 43.7,
+      "end": 51.57
+     },
+     {
+      "t": "\"Quick,\" he whispered to his brothers, \"let's hide behind the table and stay very, very quiet.\"",
+      "start": 52.02,
+      "end": 58.55
+     },
+     {
+      "t": "And the wolf, up on the roof, was getting ready to climb down, not knowing that a nice surprise was waiting for him below.",
+      "start": 59.0,
+      "end": 66.92
+     },
+     {
+      "t": "Meanwhile the three little pigs held their breath: they held hands and stared at the pot steaming softly.",
+      "start": 67.38,
+      "end": 74.25,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "\"Quiet,\" whispered the big brother, \"and don't be afraid.\"",
+      "start": 74.7,
+      "end": 78.6
+     },
+     {
+      "t": "The wolf put one paw into the chimney, then the other, and started lowering himself down, very pleased.",
+      "start": 79.05,
+      "end": 86.0
+     },
+     {
+      "t": "\"These little pigs don't know how clever I am!\" he thought, chuckling to himself, while the soot made him want to sneeze: \"Achoo... achoo...!\"",
+      "start": 86.45,
+      "end": 95.4
+     }
+    ]
+   },
+   "camera": {
+    "type": "kenburns",
+    "from": {
+     "scale": 1.0,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.12,
+     "x": 0,
+     "y": -0.03
+    }
+   }
+  },
+  {
+   "id": "06",
+   "layers": [
+    {
+     "image": "scenes/06/back.webp",
+     "depth": 0.3
+    },
+    {
+     "image": "scenes/06/back2.webp",
+     "depth": 0.3,
+     "hidden": true
+    }
+   ],
+   "audio": {
+    "it": "audio/it/06.m4a",
+    "en": "audio/en/06.m4a"
+   },
+   "text": {
+    "it": [
+     {
+      "t": "Il lupo si calò nel camino tutto nero di fuliggine e cominciò a scendere: giù, giù, sempre più giù.",
+      "start": 0.6,
+      "end": 6.92
+     },
+     {
+      "t": "\"Adesso vi prendo, porcellini!\", rideva tra sé.",
+      "start": 7.38,
+      "end": 10.97
+     },
+     {
+      "t": "Ma proprio sotto il camino c'era la grande pentola con l'acqua calda.",
+      "start": 11.43,
+      "end": 16.1
+     },
+     {
+      "t": "Splash!",
+      "start": 16.55,
+      "end": 17.8
+     },
+     {
+      "t": "Il lupo ci finì dentro con tutto il sedere!",
+      "start": 18.25,
+      "end": 21.65
+     },
+     {
+      "t": "\"Ahi, ahi, ahi, che scottatura!\", urlò, saltando fuori dalla pentola più in fretta di un fulmine.",
+      "start": 22.1,
+      "end": 28.18
+     },
+     {
+      "t": "Schizzò fuori dal camino, attraversò la stanza come una saetta e corse via nella notte, con la coda tra le gambe.",
+      "start": 28.62,
+      "end": 36.15
+     },
+     {
+      "t": "Corse attraverso il prato, corse nel bosco buio, corse finché le gambe gli fecero male, e non tornò mai più.",
+      "start": 36.6,
+      "end": 43.8
+     },
+     {
+      "t": "I tre porcellini uscirono da dietro il tavolo e si abbracciarono forte.",
+      "start": 44.25,
+      "end": 49.17
+     },
+     {
+      "t": "\"Evviva!\", gridarono.",
+      "start": 49.62,
+      "end": 51.8
+     },
+     {
+      "t": "\"Il lupo è scappato via!\"",
+      "start": 52.25,
+      "end": 54.77
+     },
+     {
+      "t": "E risero tutti insieme, perché adesso erano al sicuro nella loro bella casetta di mattoni.",
+      "start": 55.23,
+      "end": 61.25
+     },
+     {
+      "t": "Il fratello più grande chiuse bene la porta del camino e disse: \"Vedrai che il lupo ha imparato la lezione!\"",
+      "start": 61.7,
+      "end": 68.78
+     },
+     {
+      "t": "Poi apparecchiarono di nuovo il tavolo, perché correre e ridere mette una gran fame.",
+      "start": 69.23,
+      "end": 74.78,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "Mangiarono pane, formaggio e mele, e brindarono con tre bicchieri di latte fresco.",
+      "start": 75.23,
+      "end": 80.75
+     },
+     {
+      "t": "\"Alla nostra casetta di mattoni!\", disse il più piccolo alzando il bicchiere.",
+      "start": 81.2,
+      "end": 86.1
+     },
+     {
+      "t": "\"E alla nostra famiglia!\", aggiunsero gli altri due, facendo tintinnare i bicchieri: clin, clin!",
+      "start": 86.55,
+      "end": 92.83
+     }
+    ],
+    "en": [
+     {
+      "t": "The wolf slipped into the chimney, all black with soot, and started climbing down: down, down, further and further down.",
+      "start": 0.6,
+      "end": 8.4
+     },
+     {
+      "t": "\"Now I will catch you, little pigs!\" he chuckled to himself.",
+      "start": 8.85,
+      "end": 12.8
+     },
+     {
+      "t": "But right under the chimney stood the big pot full of hot water.",
+      "start": 13.25,
+      "end": 17.2
+     },
+     {
+      "t": "Splash!",
+      "start": 17.65,
+      "end": 19.25
+     },
+     {
+      "t": "The wolf landed in it, bottom first!",
+      "start": 19.7,
+      "end": 22.62
+     },
+     {
+      "t": "\"Ouch, ouch, ouch, how hot!\" he howled, jumping out of the pot as fast as lightning.",
+      "start": 23.07,
+      "end": 28.7
+     },
+     {
+      "t": "He shot out of the fireplace, dashed across the room like a thunderbolt and ran off into the night, with his tail between his legs.",
+      "start": 29.15,
+      "end": 37.75
+     },
+     {
+      "t": "He ran across the meadow, he ran into the dark wood, he ran until his legs ached, and he never came back again.",
+      "start": 38.2,
+      "end": 45.75
+     },
+     {
+      "t": "The three little pigs came out from behind the table and hugged each other tight.",
+      "start": 46.2,
+      "end": 51.27
+     },
+     {
+      "t": "\"Hurray!\" they shouted.",
+      "start": 51.72,
+      "end": 53.9
+     },
+     {
+      "t": "\"The wolf has run away!\"",
+      "start": 54.35,
+      "end": 56.52
+     },
+     {
+      "t": "And they all laughed together, because now they were safe in their beautiful brick house.",
+      "start": 56.97,
+      "end": 62.2
+     },
+     {
+      "t": "The eldest brother shut the fireplace door tight and said: \"That wolf has learned his lesson, you'll see!\"",
+      "start": 62.65,
+      "end": 69.2
+     },
+     {
+      "t": "Then they laid the table again, because running and laughing make you very hungry.",
+      "start": 69.65,
+      "end": 74.82,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "They ate bread, cheese and apples, and toasted with three glasses of fresh milk.",
+      "start": 75.27,
+      "end": 80.77
+     },
+     {
+      "t": "\"To our brick house!\" said the smallest, raising his glass.",
+      "start": 81.22,
+      "end": 85.22
+     },
+     {
+      "t": "\"And to our family!\" added the other two, clinking their glasses: clink, clink!",
+      "start": 85.67,
+      "end": 90.97
+     }
+    ]
+   },
+   "camera": {
+    "type": "kenburns",
+    "from": {
+     "scale": 1.1,
+     "x": -0.03,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.1,
+     "x": 0.03,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "07",
+   "layers": [
+    {
+     "image": "scenes/07/back.webp",
+     "depth": 0.3
+    },
+    {
+     "image": "scenes/07/back2.webp",
+     "depth": 0.3,
+     "hidden": true
+    }
+   ],
+   "audio": {
+    "it": "audio/it/07.m4a",
+    "en": "audio/en/07.m4a"
+   },
+   "text": {
+    "it": [
+     {
+      "t": "Quella sera, nella casetta di mattoni, tutto era tranquillo e profumato.",
+      "start": 0.6,
+      "end": 5.55
+     },
+     {
+      "t": "Il fuoco crepitava piano nel camino, e i tre porcellini cenarono insieme con una zuppa calda e fumante.",
+      "start": 6.0,
+      "end": 13.2
+     },
+     {
+      "t": "Poi si lavarono i dentini, si misero i pigiami e si infilarono nei loro lettini morbidi, uno accanto all'altro.",
+      "start": 13.65,
+      "end": 20.75
+     },
+     {
+      "t": "Dalla finestra si vedeva la luna rotonda e le stelline che brillavano nel cielo blu.",
+      "start": 21.2,
+      "end": 26.95
+     },
+     {
+      "t": "\"Grazie per averci accolti nella tua casetta\", dissero i due fratellini al più grande.",
+      "start": 27.4,
+      "end": 33.02
+     },
+     {
+      "t": "\"E grazie a voi per essere venuti\", rispose lui, spegnendo la luce.",
+      "start": 33.48,
+      "end": 38.2
+     },
+     {
+      "t": "Il più piccolo strinse il suo cuscino e disse: \"Domani ti aiuto a sistemare il giardino, fratellone!\"",
+      "start": 38.65,
+      "end": 45.4
+     },
+     {
+      "t": "\"E io ti aiuto a lavare i piatti!\", disse il secondo.",
+      "start": 45.85,
+      "end": 49.6
+     },
+     {
+      "t": "Il fratello grande sorrise contento: lavorare insieme è molto più bello.",
+      "start": 50.05,
+      "end": 55.43
+     },
+     {
+      "t": "I tre porcellini si strinsero sotto la coperta calda, si augurarono la buonanotte e si addormentarono felici, mentre il vento accarezzava dolcemente il tetto e la luna faceva la guardia alla casetta.",
+      "start": 55.88,
+      "end": 68.68,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "E adesso chiudi gli occhi anche tu.",
+      "start": 69.12,
+      "end": 71.97
+     },
+     {
+      "t": "Buonanotte.",
+      "start": 72.42,
+      "end": 74.2,
+      "cues": [
+       {
+        "action": "tint",
+        "color": "202048",
+        "amount": 0.3,
+        "duration": 4
+       }
+      ]
+     }
+    ],
+    "en": [
+     {
+      "t": "That evening, in the brick house, everything was peaceful and smelled so nice.",
+      "start": 0.6,
+      "end": 5.65
+     },
+     {
+      "t": "The fire crackled softly in the fireplace, and the three little pigs had supper together with a hot, steaming soup.",
+      "start": 6.1,
+      "end": 13.57
+     },
+     {
+      "t": "Then they brushed their little teeth, put on their pyjamas and slipped into their soft little beds, side by side.",
+      "start": 14.02,
+      "end": 21.12
+     },
+     {
+      "t": "From the window they could see the round moon and the tiny stars shining in the blue sky.",
+      "start": 21.57,
+      "end": 27.2
+     },
+     {
+      "t": "\"Thank you for letting us into your house,\" the two brothers said to the eldest.",
+      "start": 27.65,
+      "end": 32.57
+     },
+     {
+      "t": "\"And thank you for coming,\" he answered, switching off the light.",
+      "start": 33.02,
+      "end": 37.02
+     },
+     {
+      "t": "The smallest hugged his pillow and said: \"Tomorrow I will help you tidy the garden, big brother!\"",
+      "start": 37.48,
+      "end": 43.75
+     },
+     {
+      "t": "\"And I will help you wash the dishes!\" said the second.",
+      "start": 44.2,
+      "end": 47.83
+     },
+     {
+      "t": "The big brother smiled happily: working together is much nicer.",
+      "start": 48.28,
+      "end": 52.85
+     },
+     {
+      "t": "The three little pigs snuggled under the warm blanket, wished each other goodnight and fell asleep, happy, while the wind gently stroked the roof and the moon stood guard over the little house.",
+      "start": 53.3,
+      "end": 65.23,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "And now you close your eyes too.",
+      "start": 65.68,
+      "end": 68.03
+     },
+     {
+      "t": "Goodnight.",
+      "start": 68.48,
+      "end": 70.1,
+      "cues": [
+       {
+        "action": "tint",
+        "color": "202048",
+        "amount": 0.3,
+        "duration": 4
+       }
+      ]
+     }
+    ]
+   },
+   "camera": {
+    "type": "kenburns",
+    "from": {
+     "scale": 1.0,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.12,
+     "x": 0,
+     "y": -0.03
+    }
+   }
+  }
+ ],
+ "minutes": 12
+}

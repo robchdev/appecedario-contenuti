@@ -1,0 +1,43 @@
+{
+ "version": 1,
+ "stories": [
+  {
+   "id": "tre-porcellini",
+   "version": 1,
+   "url": "tre-porcellini",
+   "files": [
+    "audio/en/01.m4a",
+    "audio/en/02.m4a",
+    "audio/en/03.m4a",
+    "audio/en/04.m4a",
+    "audio/en/05.m4a",
+    "audio/en/06.m4a",
+    "audio/en/07.m4a",
+    "audio/it/01.m4a",
+    "audio/it/02.m4a",
+    "audio/it/03.m4a",
+    "audio/it/04.m4a",
+    "audio/it/05.m4a",
+    "audio/it/06.m4a",
+    "audio/it/07.m4a",
+    "cover.webp",
+    "scenes/01/back.webp",
+    "scenes/01/back2.webp",
+    "scenes/02/back.webp",
+    "scenes/02/back2.webp",
+    "scenes/03/back.webp",
+    "scenes/03/back2.webp",
+    "scenes/04/back.webp",
+    "scenes/04/back2.webp",
+    "scenes/05/back.webp",
+    "scenes/05/back2.webp",
+    "scenes/06/back.webp",
+    "scenes/06/back2.webp",
+    "scenes/07/back.webp",
+    "scenes/07/back2.webp",
+    "story.json"
+   ],
+   "bytes": 13721111
+  }
+ ]
+}
