@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Appecedario — Fiabe e favole</title>
+<style>
+ body{font-family:-apple-system,system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 20px;color:#2b2540;background:#fdf8ee;line-height:1.5}
+ h1{font-family:Georgia,serif}
+ ul{list-style:none;padding:0}
+ li{display:flex;gap:14px;align-items:center;margin:12px 0;background:#fff;border-radius:14px;padding:10px}
+ img{width:72px;height:72px;object-fit:cover;border-radius:10px}
+</style>
+</head>
+<body>
+<h1>Appecedario — Fiabe e favole</h1>
+<p>Qui ci sono le fiabe e le favole che l'app <a href="https://apps.apple.com/app/id1359998860">Appecedario</a> scarica per leggerle ai bambini. Per ascoltarle apri la sezione Fiabe e favole nell'app.</p>
+<ul id="lista"></ul>
+<script>
+fetch('catalog.json').then(r => r.json()).then(c => {
+  const ul = document.getElementById('lista');
+  c.stories.forEach(s => fetch(s.url + '/story.json').then(r => r.json()).then(m => {
+    const li = document.createElement('li');
+    const img = document.createElement('img'); img.src = s.url + '/' + m.cover; img.alt = '';
+    const t = document.createElement('span'); t.textContent = (m.title.it || m.id) + ' · ' + m.minutes + ' min';
+    li.append(img, t); ul.append(li);
+  }));
+});
+</script>
+</body>
+</html>
