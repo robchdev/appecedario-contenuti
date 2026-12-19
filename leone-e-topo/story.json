@@ -1,0 +1,919 @@
+{
+ "id": "leone-e-topo",
+ "version": 1,
+ "kind": "fable",
+ "free": false,
+ "title": {
+  "it": "Il leone e il topo",
+  "en": "The Lion and the Mouse"
+ },
+ "credits": {
+  "it": "Liberamente ispirata alla favola di Esopo.",
+  "en": "Freely adapted from Aesop's fable."
+ },
+ "cover": "cover.webp",
+ "scenes": [
+  {
+   "id": "01",
+   "layers": [
+    {
+     "image": "scenes/01/back.webp",
+     "depth": 0.3
+    },
+    {
+     "image": "scenes/01/back2.webp",
+     "depth": 0.3,
+     "hidden": true
+    }
+   ],
+   "audio": {
+    "it": "audio/it/01.m4a",
+    "en": "audio/en/01.m4a"
+   },
+   "text": {
+    "it": [
+     {
+      "t": "Nella savana calda e dorata, sotto una grande acacia, dormiva un leone.",
+      "start": 0.6,
+      "end": 5.57
+     },
+     {
+      "t": "Era il re degli animali, con la criniera folta come il sole e un ruggito che faceva tremare le foglie.",
+      "start": 6.02,
+      "end": 12.55
+     },
+     {
+      "t": "Quel pomeriggio faceva molto caldo, e il leone russava piano: ronf, ronf.",
+      "start": 13.0,
+      "end": 18.12
+     },
+     {
+      "t": "Accanto a lui, tra l'erba alta, correva un topolino piccolo piccolo, con le orecchie rotonde e la coda lunga.",
+      "start": 18.57,
+      "end": 25.4
+     },
+     {
+      "t": "Giocava a rincorrere una farfalla gialla e rideva: \"Ih-ih, vieni qui!\"",
+      "start": 25.85,
+      "end": 30.73
+     },
+     {
+      "t": "Ma la farfalla volò proprio sopra il naso del leone, e il topolino, senza guardare, gli camminò sopra una zampa.",
+      "start": 31.18,
+      "end": 38.62
+     },
+     {
+      "t": "Il leone aprì un occhio, poi l'altro, e con un colpo svelto della zampaccia intrappolò il topolino sotto gli artigli.",
+      "start": 39.08,
+      "end": 46.6,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "Gli uccellini sull'acacia smisero di cantare e guardarono giù curiosi.",
+      "start": 47.05,
+      "end": 52.15
+     },
+     {
+      "t": "Anche la farfalla gialla si posò su un fiore vicino e aspettò, battendo piano le ali.",
+      "start": 52.6,
+      "end": 58.43
+     },
+     {
+      "t": "Tutta la savana trattenne il fiato: cosa avrebbe fatto il grande leone a un topolino così piccolo?",
+      "start": 58.88,
+      "end": 65.5
+     }
+    ],
+    "en": [
+     {
+      "t": "In the hot, golden savannah, under a great acacia tree, a lion was sleeping.",
+      "start": 0.6,
+      "end": 6.0
+     },
+     {
+      "t": "He was the king of the animals, with a mane as thick as the sun and a roar that made the leaves tremble.",
+      "start": 6.45,
+      "end": 13.23
+     },
+     {
+      "t": "That afternoon it was very hot, and the lion was snoring softly: snore, snore.",
+      "start": 13.68,
+      "end": 19.58
+     },
+     {
+      "t": "Next to him, in the tall grass, ran a tiny little mouse, with round ears and a long tail.",
+      "start": 20.03,
+      "end": 26.4
+     },
+     {
+      "t": "He was playing, chasing a yellow butterfly, and laughing: \"Hee-hee, come here!\"",
+      "start": 26.85,
+      "end": 32.02
+     },
+     {
+      "t": "But the butterfly flew right over the lion's nose, and the little mouse, not looking where he went, ran across one of his paws.",
+      "start": 32.48,
+      "end": 40.78
+     },
+     {
+      "t": "The lion opened one eye, then the other, and with a swift sweep of his great paw he trapped the little mouse under his claws.",
+      "start": 41.23,
+      "end": 49.25,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "The little birds in the acacia stopped singing and looked down curiously.",
+      "start": 49.7,
+      "end": 54.45
+     },
+     {
+      "t": "Even the yellow butterfly settled on a nearby flower and waited, softly beating her wings.",
+      "start": 54.9,
+      "end": 61.25
+     },
+     {
+      "t": "The whole savannah held its breath: what would the great lion do to such a tiny mouse?",
+      "start": 61.7,
+      "end": 67.3
+     }
+    ]
+   },
+   "camera": {
+    "type": "kenburns",
+    "from": {
+     "scale": 1.0,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.12,
+     "x": 0,
+     "y": -0.03
+    }
+   }
+  },
+  {
+   "id": "02",
+   "layers": [
+    {
+     "image": "scenes/02/back.webp",
+     "depth": 0.3
+    },
+    {
+     "image": "scenes/02/back2.webp",
+     "depth": 0.3,
+     "hidden": true
+    }
+   ],
+   "audio": {
+    "it": "audio/it/02.m4a",
+    "en": "audio/en/02.m4a"
+   },
+   "text": {
+    "it": [
+     {
+      "t": "\"Aiuto!",
+      "start": 0.6,
+      "end": 2.1
+     },
+     {
+      "t": "Lasciami andare, per favore!\", squittì il topolino con la vocina che tremava.",
+      "start": 2.55,
+      "end": 7.8
+     },
+     {
+      "t": "\"Sono piccolo e non ho fatto apposta!\"",
+      "start": 8.25,
+      "end": 11.32
+     },
+     {
+      "t": "Il leone lo guardò incuriosito e ruggì piano: \"E perché dovrei lasciarti andare?",
+      "start": 11.78,
+      "end": 17.4
+     },
+     {
+      "t": "Sei così piccolo che non servi a niente!\"",
+      "start": 17.85,
+      "end": 21.15
+     },
+     {
+      "t": "Il topolino si fece coraggio e disse: \"Oggi sono piccolo, è vero.",
+      "start": 21.6,
+      "end": 26.55
+     },
+     {
+      "t": "Ma un giorno, chissà, potrei aiutarti anch'io!",
+      "start": 27.0,
+      "end": 30.48
+     },
+     {
+      "t": "I piccoli possono fare grandi cose.\"",
+      "start": 30.93,
+      "end": 34.12
+     },
+     {
+      "t": "Il leone scoppiò a ridere così forte che le foglie dell'acacia tremarono tutte: \"Roar!",
+      "start": 34.58,
+      "end": 40.53
+     },
+     {
+      "t": "Tu, aiutare me?",
+      "start": 40.98,
+      "end": 42.93
+     },
+     {
+      "t": "Che idea buffa!\"",
+      "start": 43.38,
+      "end": 45.35
+     },
+     {
+      "t": "Ma quella risata lo mise di buonumore, così alzò la zampa e lasciò andare il topolino.",
+      "start": 45.8,
+      "end": 51.55
+     },
+     {
+      "t": "\"Vai pure, piccolo mio\", disse.",
+      "start": 52.0,
+      "end": 54.8
+     },
+     {
+      "t": "\"Corri a giocare!\"",
+      "start": 55.25,
+      "end": 57.33
+     },
+     {
+      "t": "E il topolino scappò via felice, con il cuore che batteva forte.",
+      "start": 57.77,
+      "end": 62.42,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     }
+    ],
+    "en": [
+     {
+      "t": "\"Help!",
+      "start": 0.6,
+      "end": 2.02
+     },
+     {
+      "t": "Let me go, please!\" squeaked the little mouse in a trembling voice.",
+      "start": 2.48,
+      "end": 6.8
+     },
+     {
+      "t": "\"I am small, and I didn't mean it!\"",
+      "start": 7.25,
+      "end": 9.93
+     },
+     {
+      "t": "The lion looked at him, curious, and roared softly: \"And why should I let you go?",
+      "start": 10.38,
+      "end": 15.62
+     },
+     {
+      "t": "You are so small you are good for nothing!\"",
+      "start": 16.07,
+      "end": 18.82
+     },
+     {
+      "t": "The little mouse plucked up his courage and said: \"Today I am small, that is true.",
+      "start": 19.27,
+      "end": 24.55
+     },
+     {
+      "t": "But one day, who knows, I might help you too!",
+      "start": 25.0,
+      "end": 28.32
+     },
+     {
+      "t": "Little ones can do big things.\"",
+      "start": 28.77,
+      "end": 31.22
+     },
+     {
+      "t": "The lion burst out laughing so loudly that all the leaves of the acacia shook: \"Roar!",
+      "start": 31.67,
+      "end": 37.6
+     },
+     {
+      "t": "You, help me?",
+      "start": 38.05,
+      "end": 39.77
+     },
+     {
+      "t": "What a funny idea!\"",
+      "start": 40.22,
+      "end": 42.22
+     },
+     {
+      "t": "But that laugh put him in a good mood, so he lifted his paw and let the little mouse go.",
+      "start": 42.67,
+      "end": 48.35
+     },
+     {
+      "t": "\"Off you go, little one,\" he said.",
+      "start": 48.8,
+      "end": 51.32
+     },
+     {
+      "t": "\"Run and play!\"",
+      "start": 51.77,
+      "end": 53.55
+     },
+     {
+      "t": "And the little mouse scampered away happily, his heart beating fast.",
+      "start": 54.0,
+      "end": 58.5,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     }
+    ]
+   },
+   "camera": {
+    "type": "kenburns",
+    "from": {
+     "scale": 1.1,
+     "x": -0.03,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.1,
+     "x": 0.03,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "03",
+   "layers": [
+    {
+     "image": "scenes/03/back.webp",
+     "depth": 0.3
+    },
+    {
+     "image": "scenes/03/back2.webp",
+     "depth": 0.3,
+     "hidden": true
+    }
+   ],
+   "audio": {
+    "it": "audio/it/03.m4a",
+    "en": "audio/en/03.m4a"
+   },
+   "text": {
+    "it": [
+     {
+      "t": "Alcuni giorni dopo, nella savana accadde una cosa brutta.",
+      "start": 0.6,
+      "end": 4.82
+     },
+     {
+      "t": "Alcuni cacciatori avevano steso tra gli alberi una grande rete per catturare il leone, e il leone ci finì dentro.",
+      "start": 5.27,
+      "end": 12.8
+     },
+     {
+      "t": "Più si dimenava, più la rete si stringeva intorno a lui.",
+      "start": 13.25,
+      "end": 17.3
+     },
+     {
+      "t": "\"Aiuto!",
+      "start": 17.75,
+      "end": 19.25
+     },
+     {
+      "t": "Aiuto!\", ruggì il leone con tutta la voce.",
+      "start": 19.7,
+      "end": 23.0
+     },
+     {
+      "t": "Il suo ruggito arrivò lontano, fino al buco tra le radici dove dormiva il topolino.",
+      "start": 23.45,
+      "end": 29.12
+     },
+     {
+      "t": "Il topolino si svegliò di soprassalto: \"È il leone!",
+      "start": 29.57,
+      "end": 33.52
+     },
+     {
+      "t": "È il mio amico!",
+      "start": 33.98,
+      "end": 35.95
+     },
+     {
+      "t": "Devo aiutarlo!\"",
+      "start": 36.4,
+      "end": 38.35
+     },
+     {
+      "t": "Corse più veloce che poté, tra l'erba e i sassi, finché arrivò alla rete.",
+      "start": 38.8,
+      "end": 43.67
+     },
+     {
+      "t": "Il leone era triste e stanco, con la criniera tutta arruffata.",
+      "start": 44.12,
+      "end": 48.62
+     },
+     {
+      "t": "I cacciatori erano andati via a cercare aiuto, e la savana era silenziosa: solo il vento muoveva piano l'erba alta.",
+      "start": 49.08,
+      "end": 57.1
+     },
+     {
+      "t": "Il leone provò a liberarsi ancora una volta, ma la rete era troppo forte.",
+      "start": 57.55,
+      "end": 62.7
+     },
+     {
+      "t": "Allora chiuse gli occhi e aspettò, con il cuore che batteva forte.",
+      "start": 63.15,
+      "end": 67.68
+     },
+     {
+      "t": "\"Non piangere, amico mio\", disse il topolino.",
+      "start": 68.12,
+      "end": 71.58,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "\"Sono piccolo, ma i miei denti sono affilati.",
+      "start": 72.03,
+      "end": 75.55
+     },
+     {
+      "t": "Adesso vedrai!\"",
+      "start": 76.0,
+      "end": 77.95
+     }
+    ],
+    "en": [
+     {
+      "t": "A few days later, something bad happened in the savannah.",
+      "start": 0.6,
+      "end": 4.45
+     },
+     {
+      "t": "Some hunters had stretched a great net between the trees to catch the lion, and the lion ended up tangled in it.",
+      "start": 4.9,
+      "end": 12.35
+     },
+     {
+      "t": "The more he struggled, the tighter the net pulled around him.",
+      "start": 12.8,
+      "end": 16.78
+     },
+     {
+      "t": "\"Help!",
+      "start": 17.23,
+      "end": 18.65
+     },
+     {
+      "t": "Help!\" roared the lion with all his voice.",
+      "start": 19.1,
+      "end": 22.05
+     },
+     {
+      "t": "His roar travelled far, all the way to the hole between the roots where the little mouse was sleeping.",
+      "start": 22.5,
+      "end": 28.7
+     },
+     {
+      "t": "The little mouse woke with a start: \"It is the lion!",
+      "start": 29.15,
+      "end": 32.82
+     },
+     {
+      "t": "He is my friend!",
+      "start": 33.27,
+      "end": 35.17
+     },
+     {
+      "t": "I must help him!\"",
+      "start": 35.62,
+      "end": 37.42
+     },
+     {
+      "t": "He ran as fast as he could, through grass and over stones, until he reached the net.",
+      "start": 37.88,
+      "end": 43.8
+     },
+     {
+      "t": "The lion was sad and tired, with his mane all ruffled.",
+      "start": 44.25,
+      "end": 48.3
+     },
+     {
+      "t": "The hunters had gone off to fetch help, and the savannah was silent: only the wind softly moved the tall grass.",
+      "start": 48.75,
+      "end": 56.17
+     },
+     {
+      "t": "The lion tried to free himself once more, but the net was too strong.",
+      "start": 56.62,
+      "end": 61.25
+     },
+     {
+      "t": "So he closed his eyes and waited, his heart beating fast.",
+      "start": 61.7,
+      "end": 65.8
+     },
+     {
+      "t": "\"Don't cry, my friend,\" said the little mouse.",
+      "start": 66.25,
+      "end": 69.38,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "\"I am small, but my teeth are sharp.",
+      "start": 69.83,
+      "end": 72.5
+     },
+     {
+      "t": "Just watch!\"",
+      "start": 72.95,
+      "end": 74.73
+     }
+    ]
+   },
+   "camera": {
+    "type": "kenburns",
+    "from": {
+     "scale": 1.0,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.12,
+     "x": 0,
+     "y": -0.03
+    }
+   }
+  },
+  {
+   "id": "04",
+   "layers": [
+    {
+     "image": "scenes/04/back.webp",
+     "depth": 0.3
+    },
+    {
+     "image": "scenes/04/back2.webp",
+     "depth": 0.3,
+     "hidden": true
+    }
+   ],
+   "audio": {
+    "it": "audio/it/04.m4a",
+    "en": "audio/en/04.m4a"
+   },
+   "text": {
+    "it": [
+     {
+      "t": "Il topolino si arrampicò sulla rete e cominciò a rosicchiare le corde, una dopo l'altra: cric, cric, cric.",
+      "start": 0.6,
+      "end": 7.6
+     },
+     {
+      "t": "Lavorò senza fermarsi, mentre il sole scendeva e il cielo diventava arancione.",
+      "start": 8.05,
+      "end": 13.48
+     },
+     {
+      "t": "Il leone lo guardava senza fiato.",
+      "start": 13.93,
+      "end": 17.0
+     },
+     {
+      "t": "Cric, crac!",
+      "start": 17.45,
+      "end": 18.88
+     },
+     {
+      "t": "Una corda si ruppe.",
+      "start": 19.33,
+      "end": 21.48
+     },
+     {
+      "t": "Cric, crac!",
+      "start": 21.93,
+      "end": 23.35
+     },
+     {
+      "t": "Se ne ruppe un'altra.",
+      "start": 23.8,
+      "end": 26.05
+     },
+     {
+      "t": "Alla fine la rete si aprì e il leone poté uscire libero, scuotendo la sua grande criniera.",
+      "start": 26.5,
+      "end": 32.48
+     },
+     {
+      "t": "\"Evviva!\", ruggì felice, e la sua voce fece ridere tutti gli uccelli.",
+      "start": 32.93,
+      "end": 37.68
+     },
+     {
+      "t": "Poi si chinò verso il topolino e lo ringraziò con il naso: \"Mi hai salvato, piccolo amico.",
+      "start": 38.13,
+      "end": 44.33
+     },
+     {
+      "t": "Avevi ragione tu: i piccoli possono fare grandi cose.\"",
+      "start": 44.78,
+      "end": 48.8
+     },
+     {
+      "t": "E il topolino, tutto fiero, si arrampicò sulla sua criniera morbida come su una montagna dorata.",
+      "start": 49.25,
+      "end": 55.78,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     }
+    ],
+    "en": [
+     {
+      "t": "The little mouse climbed onto the net and started gnawing through the ropes, one after another: nibble, nibble, nibble.",
+      "start": 0.6,
+      "end": 8.12
+     },
+     {
+      "t": "He worked without stopping, while the sun went down and the sky turned orange.",
+      "start": 8.58,
+      "end": 13.68
+     },
+     {
+      "t": "The lion watched him, holding his breath.",
+      "start": 14.12,
+      "end": 17.02
+     },
+     {
+      "t": "Nibble, snap!",
+      "start": 17.48,
+      "end": 19.2
+     },
+     {
+      "t": "One rope broke.",
+      "start": 19.65,
+      "end": 21.53
+     },
+     {
+      "t": "Nibble, snap!",
+      "start": 21.98,
+      "end": 23.7
+     },
+     {
+      "t": "Another one broke.",
+      "start": 24.15,
+      "end": 26.15
+     },
+     {
+      "t": "At last the net opened and the lion stepped out, free, shaking his great mane.",
+      "start": 26.6,
+      "end": 32.08
+     },
+     {
+      "t": "\"Hurray!\" he roared happily, and his voice made all the birds laugh.",
+      "start": 32.52,
+      "end": 37.12
+     },
+     {
+      "t": "Then he bent down to the little mouse and thanked him with his nose: \"You saved me, little friend.",
+      "start": 37.57,
+      "end": 43.57
+     },
+     {
+      "t": "You were right: little ones can do big things.\"",
+      "start": 44.02,
+      "end": 47.23
+     },
+     {
+      "t": "And the little mouse, very proud, climbed up his mane as if it were a golden mountain.",
+      "start": 47.67,
+      "end": 53.32,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     }
+    ]
+   },
+   "camera": {
+    "type": "kenburns",
+    "from": {
+     "scale": 1.1,
+     "x": -0.03,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.1,
+     "x": 0.03,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "05",
+   "layers": [
+    {
+     "image": "scenes/05/back.webp",
+     "depth": 0.3
+    },
+    {
+     "image": "scenes/05/back2.webp",
+     "depth": 0.3,
+     "hidden": true
+    }
+   ],
+   "audio": {
+    "it": "audio/it/05.m4a",
+    "en": "audio/en/05.m4a"
+   },
+   "text": {
+    "it": [
+     {
+      "t": "Quella sera il leone e il topolino restarono insieme sotto l'acacia a guardare le stelle.",
+      "start": 0.6,
+      "end": 6.6
+     },
+     {
+      "t": "La luna era grande e tonda, e la savana era silenziosa e fresca.",
+      "start": 7.05,
+      "end": 11.8
+     },
+     {
+      "t": "Il topolino si rannicchiò tra le zampe del leone, al calduccio della sua criniera, e il leone russava piano per fargli da ninna nanna: ronf, ronf.",
+      "start": 12.25,
+      "end": 21.52
+     },
+     {
+      "t": "Le lucciole si accesero una a una tra l'erba, come tante piccole lanterne, e un gufo cantò dolcemente da lontano: \"Uuh, uuh.\"",
+      "start": 21.98,
+      "end": 29.95
+     },
+     {
+      "t": "\"Buonanotte, piccolo amico\", disse il leone.",
+      "start": 30.4,
+      "end": 33.77
+     },
+     {
+      "t": "\"Buonanotte, grande amico\", rispose il topolino sbadigliando.",
+      "start": 34.23,
+      "end": 38.65,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "E da quel giorno furono amici per sempre, un grande e un piccolo, e si vollero un mondo di bene.",
+      "start": 39.1,
+      "end": 45.4
+     },
+     {
+      "t": "Chi è piccolo può aiutare chi è grande.",
+      "start": 45.85,
+      "end": 48.95
+     },
+     {
+      "t": "Buonanotte.",
+      "start": 49.4,
+      "end": 51.17,
+      "cues": [
+       {
+        "action": "tint",
+        "color": "202048",
+        "amount": 0.3,
+        "duration": 4
+       }
+      ]
+     }
+    ],
+    "en": [
+     {
+      "t": "That evening the lion and the little mouse stayed together under the acacia tree, watching the stars.",
+      "start": 0.6,
+      "end": 6.97
+     },
+     {
+      "t": "The moon was big and round, and the savannah was quiet and cool.",
+      "start": 7.42,
+      "end": 12.0
+     },
+     {
+      "t": "The little mouse curled up between the lion's paws, warm inside his mane, and the lion snored softly to sing him a lullaby: snore, snore.",
+      "start": 12.45,
+      "end": 22.3
+     },
+     {
+      "t": "The fireflies lit up one by one in the grass, like so many tiny lanterns, and an owl called softly from far away: \"Twit, twoo.\"",
+      "start": 22.75,
+      "end": 31.93
+     },
+     {
+      "t": "\"Goodnight, little friend,\" said the lion.",
+      "start": 32.38,
+      "end": 35.35
+     },
+     {
+      "t": "\"Goodnight, big friend,\" answered the little mouse with a yawn.",
+      "start": 35.8,
+      "end": 39.8,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "And from that day on they were friends for ever, one big and one small, and they loved each other so very much.",
+      "start": 40.25,
+      "end": 47.48
+     },
+     {
+      "t": "Little ones can help big ones.",
+      "start": 47.92,
+      "end": 50.38
+     },
+     {
+      "t": "Goodnight.",
+      "start": 50.82,
+      "end": 52.45,
+      "cues": [
+       {
+        "action": "tint",
+        "color": "202048",
+        "amount": 0.3,
+        "duration": 4
+       }
+      ]
+     }
+    ]
+   },
+   "camera": {
+    "type": "kenburns",
+    "from": {
+     "scale": 1.0,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.12,
+     "x": 0,
+     "y": -0.03
+    }
+   }
+  }
+ ],
+ "minutes": 5
+}

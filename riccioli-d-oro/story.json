@@ -1,0 +1,1355 @@
+{
+ "id": "riccioli-d-oro",
+ "version": 1,
+ "kind": "fairy",
+ "free": false,
+ "title": {
+  "it": "Riccioli d'oro e i tre orsi",
+  "en": "Goldilocks and the Three Bears"
+ },
+ "credits": {
+  "it": "Liberamente ispirata alla fiaba tradizionale inglese, raccontata da Robert Southey (1837).",
+  "en": "Freely adapted from the traditional English tale, told by Robert Southey (1837)."
+ },
+ "cover": "cover.webp",
+ "scenes": [
+  {
+   "id": "01",
+   "layers": [
+    {
+     "image": "scenes/01/back.webp",
+     "depth": 0.3
+    },
+    {
+     "image": "scenes/01/back2.webp",
+     "depth": 0.3,
+     "hidden": true
+    }
+   ],
+   "audio": {
+    "it": "audio/it/01.m4a",
+    "en": "audio/en/01.m4a"
+   },
+   "text": {
+    "it": [
+     {
+      "t": "C'era una volta una bambina con i capelli biondi e ricci come fili d'oro, e per questo tutti la chiamavano Riccioli d'oro.",
+      "start": 0.6,
+      "end": 8.35
+     },
+     {
+      "t": "Viveva con la mamma e il papà in una casetta ai margini di un grande bosco verde, pieno di querce, scoiattoli e uccellini che cantavano.",
+      "start": 8.8,
+      "end": 17.62
+     },
+     {
+      "t": "Una mattina d'autunno, mentre il sole filtrava tra le foglie gialle e rosse, Riccioli d'oro uscì a fare una passeggiata con il suo cestino.",
+      "start": 18.07,
+      "end": 26.9
+     },
+     {
+      "t": "\"Non andare troppo lontano\", le disse la mamma.",
+      "start": 27.35,
+      "end": 30.87
+     },
+     {
+      "t": "\"Resta dove si vedono le luci di casa.\"",
+      "start": 31.32,
+      "end": 34.57
+     },
+     {
+      "t": "La bambina promise, ma mentre rincorreva una farfalla arancione fece un passetto, poi un altro, e senza accorgersene entrò nel cuore del bosco, dove gli alberi erano più fitti e i rumori più misteriosi.",
+      "start": 35.02,
+      "end": 47.65
+     },
+     {
+      "t": "Uno scoiattolo rosso la salutò da un ramo: \"Ciao ciao!\", e un pettirosso le volò intorno cantando.",
+      "start": 48.1,
+      "end": 54.45,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "Riccioli d'oro rise e lo seguì saltellando tra le foglie secche, che facevano cric-croc sotto le sue scarpette.",
+      "start": 54.9,
+      "end": 62.25
+     },
+     {
+      "t": "Raccolse una ghianda lucida, poi una pigna profumata, e le mise nel cestino per farle vedere alla mamma.",
+      "start": 62.7,
+      "end": 69.7
+     },
+     {
+      "t": "Il bosco profumava di muschio e di funghi, e i raggi del sole giocavano a nascondino tra i rami.",
+      "start": 70.15,
+      "end": 76.65
+     },
+     {
+      "t": "\"Che bello qui!\", disse, raccogliendo foglie colorate.",
+      "start": 77.1,
+      "end": 80.65
+     },
+     {
+      "t": "E cammina cammina, arrivò davanti a una casetta di legno che non aveva mai visto prima.",
+      "start": 81.1,
+      "end": 87.02
+     }
+    ],
+    "en": [
+     {
+      "t": "Once upon a time there was a little girl with blonde hair as curly as threads of gold, and that is why everyone called her Goldilocks.",
+      "start": 0.6,
+      "end": 9.32
+     },
+     {
+      "t": "She lived with her mother and father in a cottage at the edge of a big green wood, full of oak trees, squirrels and little birds that sang.",
+      "start": 9.77,
+      "end": 18.52
+     },
+     {
+      "t": "One autumn morning, while the sun filtered through the yellow and red leaves, Goldilocks went out for a walk with her basket.",
+      "start": 18.97,
+      "end": 26.92
+     },
+     {
+      "t": "\"Don't go too far,\" her mother told her.",
+      "start": 27.38,
+      "end": 30.43
+     },
+     {
+      "t": "\"Stay where you can see the lights of home.\"",
+      "start": 30.88,
+      "end": 33.65
+     },
+     {
+      "t": "The little girl promised, but while she was chasing an orange butterfly she took one little step, then another, and without noticing she wandered into the heart of the wood, where the trees grew thicker and the sounds more mysterious.",
+      "start": 34.1,
+      "end": 48.67
+     },
+     {
+      "t": "A red squirrel greeted her from a branch: \"Hello hello!\", and a robin flew around her, singing.",
+      "start": 49.12,
+      "end": 55.4,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "Goldilocks laughed and skipped after it through the dry leaves, which went crunch-crunch under her little shoes.",
+      "start": 55.85,
+      "end": 62.5
+     },
+     {
+      "t": "She picked up a shiny acorn, then a sweet-smelling pine cone, and put them in her basket to show her mother.",
+      "start": 62.95,
+      "end": 70.25
+     },
+     {
+      "t": "The wood smelled of moss and mushrooms, and the sunbeams played hide-and-seek among the branches.",
+      "start": 70.7,
+      "end": 77.1
+     },
+     {
+      "t": "\"How lovely it is here!\" she said, picking up colourful leaves.",
+      "start": 77.55,
+      "end": 81.83
+     },
+     {
+      "t": "And walk, walk, she came to a wooden cottage she had never seen before.",
+      "start": 82.27,
+      "end": 87.02
+     }
+    ]
+   },
+   "camera": {
+    "type": "kenburns",
+    "from": {
+     "scale": 1.0,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.12,
+     "x": 0,
+     "y": -0.03
+    }
+   }
+  },
+  {
+   "id": "02",
+   "layers": [
+    {
+     "image": "scenes/02/back.webp",
+     "depth": 0.3
+    },
+    {
+     "image": "scenes/02/back2.webp",
+     "depth": 0.3,
+     "hidden": true
+    }
+   ],
+   "audio": {
+    "it": "audio/it/02.m4a",
+    "en": "audio/en/02.m4a"
+   },
+   "text": {
+    "it": [
+     {
+      "t": "La casetta di legno era piccola e carina, con il tetto di paglia e i fiori alle finestre.",
+      "start": 0.6,
+      "end": 6.52
+     },
+     {
+      "t": "Dal camino usciva un filo di fumo che profumava di buono.",
+      "start": 6.97,
+      "end": 11.15
+     },
+     {
+      "t": "Riccioli d'oro bussò piano: toc, toc.",
+      "start": 11.6,
+      "end": 14.62
+     },
+     {
+      "t": "Nessuno rispose.",
+      "start": 15.07,
+      "end": 17.2
+     },
+     {
+      "t": "Bussò più forte: toc, toc, toc!",
+      "start": 17.65,
+      "end": 20.45
+     },
+     {
+      "t": "Ancora silenzio.",
+      "start": 20.9,
+      "end": 22.95
+     },
+     {
+      "t": "Allora spinse la porticina, che si aprì con un piccolo cigolio, e fece capolino dentro.",
+      "start": 23.4,
+      "end": 29.5
+     },
+     {
+      "t": "\"C'è nessuno?\", chiese.",
+      "start": 29.95,
+      "end": 32.15
+     },
+     {
+      "t": "Nella stanza non c'era nessuno, ma sul tavolo c'erano tre scodelle di zuppa d'avena ancora fumante: una grande, una media e una piccolina.",
+      "start": 32.6,
+      "end": 41.45
+     },
+     {
+      "t": "Accanto a ogni scodella c'era un cucchiaio della stessa misura: uno grande, uno medio e uno piccolino.",
+      "start": 41.9,
+      "end": 48.82
+     },
+     {
+      "t": "Dal camino veniva un tepore dolce, e sulla mensola c'erano tre tazze colorate: una blu, una verde e una gialla.",
+      "start": 49.27,
+      "end": 56.73
+     },
+     {
+      "t": "\"Che casetta ordinata!\", pensò Riccioli d'oro guardandosi intorno.",
+      "start": 57.17,
+      "end": 61.77
+     },
+     {
+      "t": "\"Chissà chi ci abita!\"",
+      "start": 62.22,
+      "end": 64.42
+     },
+     {
+      "t": "Chiamò ancora una volta: \"C'è nessuno?\"",
+      "start": 64.88,
+      "end": 67.97
+     },
+     {
+      "t": "Ma rispose solo il ticchettio dell'orologio a cucù: tic-tac, tic-tac.",
+      "start": 68.42,
+      "end": 73.17
+     },
+     {
+      "t": "\"Che profumino!\", disse Riccioli d'oro, dimenticando le buone maniere.",
+      "start": 73.62,
+      "end": 78.22,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "E senza chiedere permesso a nessuno, si sedette al tavolo per assaggiare quella zuppa che sembrava così buona.",
+      "start": 78.67,
+      "end": 85.95
+     }
+    ],
+    "en": [
+     {
+      "t": "The wooden cottage was small and pretty, with a straw roof and flowers at the windows.",
+      "start": 0.6,
+      "end": 6.17
+     },
+     {
+      "t": "From the chimney rose a thin thread of smoke that smelled delicious.",
+      "start": 6.62,
+      "end": 11.18
+     },
+     {
+      "t": "Goldilocks knocked softly: knock, knock.",
+      "start": 11.62,
+      "end": 15.0
+     },
+     {
+      "t": "Nobody answered.",
+      "start": 15.45,
+      "end": 17.38
+     },
+     {
+      "t": "She knocked louder: knock, knock, knock!",
+      "start": 17.82,
+      "end": 20.95
+     },
+     {
+      "t": "Still silence.",
+      "start": 21.4,
+      "end": 23.25
+     },
+     {
+      "t": "So she pushed the little door, which opened with a tiny creak, and peeped inside.",
+      "start": 23.7,
+      "end": 29.15
+     },
+     {
+      "t": "\"Is anybody there?\" she asked.",
+      "start": 29.6,
+      "end": 32.27
+     },
+     {
+      "t": "There was nobody in the room, but on the table stood three bowls of oatmeal porridge, still steaming: one big, one middle-sized and one tiny.",
+      "start": 32.73,
+      "end": 42.4
+     },
+     {
+      "t": "Next to each bowl lay a spoon of the same size: one big, one middle-sized and one tiny.",
+      "start": 42.85,
+      "end": 49.4
+     },
+     {
+      "t": "A gentle warmth came from the fireplace, and on the shelf stood three colourful cups: one blue, one green and one yellow.",
+      "start": 49.85,
+      "end": 58.33
+     },
+     {
+      "t": "\"What a tidy little house!\" thought Goldilocks, looking around.",
+      "start": 58.77,
+      "end": 63.0
+     },
+     {
+      "t": "\"I wonder who lives here!\"",
+      "start": 63.45,
+      "end": 65.5
+     },
+     {
+      "t": "She called once more: \"Is anybody there?\"",
+      "start": 65.95,
+      "end": 69.05
+     },
+     {
+      "t": "But only the cuckoo clock answered: tick-tock, tick-tock.",
+      "start": 69.5,
+      "end": 73.67
+     },
+     {
+      "t": "\"How yummy that smells!\" said Goldilocks, forgetting her good manners.",
+      "start": 74.12,
+      "end": 79.02,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "And without asking anyone's permission, she sat down at the table to taste that porridge which looked so good.",
+      "start": 79.47,
+      "end": 86.27
+     }
+    ]
+   },
+   "camera": {
+    "type": "kenburns",
+    "from": {
+     "scale": 1.1,
+     "x": -0.03,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.1,
+     "x": 0.03,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "03",
+   "layers": [
+    {
+     "image": "scenes/03/back.webp",
+     "depth": 0.3
+    },
+    {
+     "image": "scenes/03/back2.webp",
+     "depth": 0.3,
+     "hidden": true
+    }
+   ],
+   "audio": {
+    "it": "audio/it/03.m4a",
+    "en": "audio/en/03.m4a"
+   },
+   "text": {
+    "it": [
+     {
+      "t": "Prima assaggiò la scodella grande: \"Ahi, che caldo!",
+      "start": 0.6,
+      "end": 4.27
+     },
+     {
+      "t": "Brucia, brucia!\"",
+      "start": 4.72,
+      "end": 6.67
+     },
+     {
+      "t": "Poi assaggiò quella media: \"Brrr, che freddo!",
+      "start": 7.12,
+      "end": 11.05
+     },
+     {
+      "t": "È proprio gelata.\"",
+      "start": 11.5,
+      "end": 13.72
+     },
+     {
+      "t": "Alla fine assaggiò quella piccolina, soffiando piano: \"Mmm!",
+      "start": 14.18,
+      "end": 18.85
+     },
+     {
+      "t": "Questa è perfetta, né calda né fredda!\"",
+      "start": 19.3,
+      "end": 22.35
+     },
+     {
+      "t": "E la mangiò tutta quanta, fino all'ultimo cucchiaino.",
+      "start": 22.8,
+      "end": 26.65
+     },
+     {
+      "t": "Con la pancia piena, Riccioli d'oro guardò intorno e vide tre sedie vicino al fuoco: una grande, una media e una piccolina.",
+      "start": 27.1,
+      "end": 35.3
+     },
+     {
+      "t": "Provò a sedersi su quella grande, ma era troppo dura.",
+      "start": 35.75,
+      "end": 39.62
+     },
+     {
+      "t": "Provò quella media, ma era troppo morbida e ci sprofondò dentro.",
+      "start": 40.08,
+      "end": 44.65,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "Poi si sedette su quella piccolina: \"Oh, questa è proprio comoda!\"",
+      "start": 45.1,
+      "end": 49.77
+     },
+     {
+      "t": "Ma crac!",
+      "start": 50.23,
+      "end": 51.65
+     },
+     {
+      "t": "La seggiolina si ruppe sotto il suo peso e Riccioli d'oro finì con il sedere per terra.",
+      "start": 52.1,
+      "end": 57.9
+     },
+     {
+      "t": "\"Ops!\", disse ridendo un pochino, e si rialzò in piedi.",
+      "start": 58.35,
+      "end": 62.12
+     },
+     {
+      "t": "Guardò la povera seggiolina rotta e le venne un po' da piangere: \"Oh no, che guaio ho combinato!\"",
+      "start": 62.58,
+      "end": 69.03
+     },
+     {
+      "t": "Provò a rimettere a posto la gambetta, ma non ci riuscì.",
+      "start": 69.48,
+      "end": 73.3
+     },
+     {
+      "t": "\"La aggiusterò dopo\", promise tra sé, anche se non sapeva bene come fare.",
+      "start": 73.75,
+      "end": 78.78
+     },
+     {
+      "t": "Poi sbadigliò forte: tutta quella zuppa e tutte quelle emozioni le avevano fatto venire un gran sonno, e i suoi occhietti cominciavano a chiudersi da soli.",
+      "start": 79.23,
+      "end": 89.05
+     }
+    ],
+    "en": [
+     {
+      "t": "First she tasted the big bowl: \"Ouch, how hot!",
+      "start": 0.6,
+      "end": 4.27
+     },
+     {
+      "t": "It burns, it burns!\"",
+      "start": 4.72,
+      "end": 6.75
+     },
+     {
+      "t": "Then she tasted the middle-sized one: \"Brrr, how cold!",
+      "start": 7.2,
+      "end": 11.77
+     },
+     {
+      "t": "It is freezing.\"",
+      "start": 12.22,
+      "end": 14.07
+     },
+     {
+      "t": "At last she tasted the tiny one, blowing softly on it: \"Mmm!",
+      "start": 14.53,
+      "end": 19.18
+     },
+     {
+      "t": "This one is just right, neither hot nor cold!\"",
+      "start": 19.62,
+      "end": 22.98
+     },
+     {
+      "t": "And she ate it all up, down to the very last spoonful.",
+      "start": 23.43,
+      "end": 27.12
+     },
+     {
+      "t": "With her tummy full, Goldilocks looked around and saw three chairs by the fire: one big, one middle-sized and one tiny.",
+      "start": 27.58,
+      "end": 35.98
+     },
+     {
+      "t": "She tried sitting on the big one, but it was too hard.",
+      "start": 36.43,
+      "end": 40.03
+     },
+     {
+      "t": "She tried the middle-sized one, but it was too soft and she sank right into it.",
+      "start": 40.48,
+      "end": 45.75,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "Then she sat on the tiny one: \"Oh, this one is really comfy!\"",
+      "start": 46.2,
+      "end": 50.68
+     },
+     {
+      "t": "But crack!",
+      "start": 51.12,
+      "end": 52.67
+     },
+     {
+      "t": "The little chair broke under her weight and Goldilocks landed bottom-first on the floor.",
+      "start": 53.12,
+      "end": 58.92
+     },
+     {
+      "t": "\"Oops!\" she said with a little laugh, and got back up.",
+      "start": 59.38,
+      "end": 62.88
+     },
+     {
+      "t": "She looked at the poor broken chair and felt like crying a little: \"Oh no, what a mess I have made!\"",
+      "start": 63.33,
+      "end": 69.65
+     },
+     {
+      "t": "She tried to fix the little leg back on, but she couldn't.",
+      "start": 70.1,
+      "end": 73.8
+     },
+     {
+      "t": "\"I will mend it later,\" she promised herself, though she didn't quite know how.",
+      "start": 74.25,
+      "end": 79.05
+     },
+     {
+      "t": "Then she yawned widely: all that porridge and all that excitement had made her very sleepy, and her little eyes were closing all by themselves.",
+      "start": 79.5,
+      "end": 88.85
+     }
+    ]
+   },
+   "camera": {
+    "type": "kenburns",
+    "from": {
+     "scale": 1.0,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.12,
+     "x": 0,
+     "y": -0.03
+    }
+   }
+  },
+  {
+   "id": "04",
+   "layers": [
+    {
+     "image": "scenes/04/back.webp",
+     "depth": 0.3
+    },
+    {
+     "image": "scenes/04/back2.webp",
+     "depth": 0.3,
+     "hidden": true
+    }
+   ],
+   "audio": {
+    "it": "audio/it/04.m4a",
+    "en": "audio/en/04.m4a"
+   },
+   "text": {
+    "it": [
+     {
+      "t": "Dopo aver mangiato e giocato, a Riccioli d'oro venne un grande sbadiglio: la passeggiata l'aveva stancata proprio tanto.",
+      "start": 0.6,
+      "end": 8.5
+     },
+     {
+      "t": "Salì la scaletta di legno e arrivò in una cameretta con tre lettini: uno grande, uno medio e uno piccolino, ognuno con la sua coperta colorata.",
+      "start": 8.95,
+      "end": 18.45
+     },
+     {
+      "t": "Si sdraiò sul letto grande, ma il cuscino era troppo alto.",
+      "start": 18.9,
+      "end": 23.12
+     },
+     {
+      "t": "Provò quello medio, ma la coperta era troppo pesante.",
+      "start": 23.57,
+      "end": 27.5
+     },
+     {
+      "t": "Alla fine si infilò nel lettino piccolino, tirò su la coperta leggera e sospirò felice: \"Questo letto è perfetto!\"",
+      "start": 27.95,
+      "end": 35.73
+     },
+     {
+      "t": "Chiuse gli occhietti e in un momento si addormentò profondamente, con i riccioli sparsi sul cuscino e un sorriso sulle labbra.",
+      "start": 36.17,
+      "end": 44.5
+     },
+     {
+      "t": "Sognò di volare sopra il bosco tenendo in mano un palloncino rosso, leggera leggera come una piuma.",
+      "start": 44.95,
+      "end": 51.75,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "Nel sogno gli scoiattoli la salutavano e le farfalle le facevano da guida tra gli alberi.",
+      "start": 52.2,
+      "end": 58.37
+     },
+     {
+      "t": "Dormiva così bene che non sentì nemmeno il cucù dell'orologio cantare l'ora: \"Cucù, cucù!\"",
+      "start": 58.82,
+      "end": 64.95
+     },
+     {
+      "t": "E mentre lei sognava felice, dalla porta di casa si sentì un rumore di passi pesanti: tum, tum, tum.",
+      "start": 65.4,
+      "end": 72.22
+     },
+     {
+      "t": "I tre orsi stavano tornando a casa!",
+      "start": 72.67,
+      "end": 75.77
+     }
+    ],
+    "en": [
+     {
+      "t": "After eating and playing, Goldilocks let out a huge yawn: the walk had made her really tired.",
+      "start": 0.6,
+      "end": 6.95
+     },
+     {
+      "t": "She climbed the wooden ladder and reached a little bedroom with three beds: one big, one middle-sized and one tiny, each with its own colourful blanket.",
+      "start": 7.4,
+      "end": 17.3
+     },
+     {
+      "t": "She lay down on the big bed, but the pillow was too high.",
+      "start": 17.75,
+      "end": 21.73
+     },
+     {
+      "t": "She tried the middle-sized one, but the blanket was too heavy.",
+      "start": 22.18,
+      "end": 26.3
+     },
+     {
+      "t": "At last she slipped into the tiny bed, pulled up the light blanket and sighed happily: \"This bed is just right!\"",
+      "start": 26.75,
+      "end": 34.23
+     },
+     {
+      "t": "She closed her little eyes and in a moment she was fast asleep, with her curls spread over the pillow and a smile on her lips.",
+      "start": 34.67,
+      "end": 42.75
+     },
+     {
+      "t": "She dreamed she was flying over the wood holding a red balloon, light, light as a feather.",
+      "start": 43.2,
+      "end": 49.37,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "In her dream the squirrels waved at her and the butterflies guided her between the trees.",
+      "start": 49.82,
+      "end": 55.7
+     },
+     {
+      "t": "She was sleeping so soundly that she didn't even hear the cuckoo clock sing the hour: \"Cuckoo, cuckoo!\"",
+      "start": 56.15,
+      "end": 62.85
+     },
+     {
+      "t": "And while she dreamed happily, heavy footsteps sounded at the front door: thump, thump, thump.",
+      "start": 63.3,
+      "end": 69.6
+     },
+     {
+      "t": "The three bears were coming home!",
+      "start": 70.05,
+      "end": 72.5
+     }
+    ]
+   },
+   "camera": {
+    "type": "kenburns",
+    "from": {
+     "scale": 1.1,
+     "x": -0.03,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.1,
+     "x": 0.03,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "05",
+   "layers": [
+    {
+     "image": "scenes/05/back.webp",
+     "depth": 0.3
+    },
+    {
+     "image": "scenes/05/back2.webp",
+     "depth": 0.3,
+     "hidden": true
+    }
+   ],
+   "audio": {
+    "it": "audio/it/05.m4a",
+    "en": "audio/en/05.m4a"
+   },
+   "text": {
+    "it": [
+     {
+      "t": "Papà Orso, grande e grosso con il pelo marrone, Mamma Orsa, dolce e morbida con un fiocco rosa, e il piccolo Orsetto, con il pelo chiaro e gli occhi curiosi, erano appena tornati dalla loro passeggiata nel bosco.",
+      "start": 0.6,
+      "end": 13.75
+     },
+     {
+      "t": "\"La zuppa si sarà raffreddata per bene\", disse Papà Orso stropicciandosi le zampe.",
+      "start": 14.2,
+      "end": 19.73
+     },
+     {
+      "t": "Ma appena entrarono in cucina, si fermarono stupiti.",
+      "start": 20.18,
+      "end": 24.23
+     },
+     {
+      "t": "\"Chi ha assaggiato la mia zuppa?\", ruggì Papà Orso con la sua vociona.",
+      "start": 24.68,
+      "end": 29.35
+     },
+     {
+      "t": "\"Chi ha assaggiato la mia zuppa?\", chiese Mamma Orsa.",
+      "start": 29.8,
+      "end": 33.52
+     },
+     {
+      "t": "\"Chi ha mangiato tutta la mia zuppa?\", piagnucolò l'Orsetto guardando la sua scodella vuota.",
+      "start": 33.98,
+      "end": 39.98
+     },
+     {
+      "t": "Poi videro le sedie: \"Chi si è seduto sulla mia sedia?\", ruggì piano Papà Orso accarezzandosi la pancia.",
+      "start": 40.43,
+      "end": 47.1
+     },
+     {
+      "t": "\"Chi si è seduto sulla mia sedia?\", chiese Mamma Orsa con le zampe sui fianchi.",
+      "start": 47.55,
+      "end": 52.95
+     },
+     {
+      "t": "E l'Orsetto disse con la vocina triste: \"Chi si è seduto sulla mia sedia e l'ha rotta?\"",
+      "start": 53.4,
+      "end": 59.18
+     },
+     {
+      "t": "Papà Orso raccolse la gambetta rotta e scosse la testa: \"Dobbiamo scoprire chi è stato.\"",
+      "start": 59.63,
+      "end": 65.73
+     },
+     {
+      "t": "Mamma Orsa annusò l'aria: \"Sento un profumino dolce, come di...\"",
+      "start": 66.18,
+      "end": 70.9
+     },
+     {
+      "t": "\"Di bambina dai capelli d'oro!\", disse l'Orsetto, e tutti e tre salirono piano piano la scaletta, verso la cameretta.",
+      "start": 71.35,
+      "end": 78.83,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     }
+    ],
+    "en": [
+     {
+      "t": "Father Bear, big and burly with brown fur, Mother Bear, sweet and soft with a pink bow, and little Baby Bear, with light fur and curious eyes, had just come back from their walk in the wood.",
+      "start": 0.6,
+      "end": 13.12
+     },
+     {
+      "t": "\"The porridge will have cooled down nicely,\" said Father Bear, rubbing his paws.",
+      "start": 13.57,
+      "end": 18.75
+     },
+     {
+      "t": "But as soon as they stepped into the kitchen, they stopped in surprise.",
+      "start": 19.2,
+      "end": 23.48
+     },
+     {
+      "t": "\"Who has tasted my porridge?\" roared Father Bear in his great big voice.",
+      "start": 23.93,
+      "end": 28.75
+     },
+     {
+      "t": "\"Who has tasted my porridge?\" asked Mother Bear.",
+      "start": 29.2,
+      "end": 32.68
+     },
+     {
+      "t": "\"Who has eaten up all of my porridge?\" whimpered Baby Bear, staring at his empty bowl.",
+      "start": 33.12,
+      "end": 38.7
+     },
+     {
+      "t": "Then they saw the chairs: \"Who has sat on my chair?\" rumbled Father Bear softly, rubbing his tummy.",
+      "start": 39.15,
+      "end": 45.82
+     },
+     {
+      "t": "\"Who has sat on my chair?\" asked Mother Bear with her paws on her hips.",
+      "start": 46.27,
+      "end": 50.9
+     },
+     {
+      "t": "And Baby Bear said in a sad little voice: \"Who has sat on my chair and broken it?\"",
+      "start": 51.35,
+      "end": 56.8
+     },
+     {
+      "t": "Father Bear picked up the broken little leg and shook his head: \"We must find out who did this.\"",
+      "start": 57.25,
+      "end": 63.17
+     },
+     {
+      "t": "Mother Bear sniffed the air: \"I smell something sweet, like...\"",
+      "start": 63.62,
+      "end": 67.92
+     },
+     {
+      "t": "\"Like a golden-haired little girl!\" said Baby Bear, and all three of them climbed softly up the little ladder, towards the bedroom.",
+      "start": 68.38,
+      "end": 76.33,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     }
+    ]
+   },
+   "camera": {
+    "type": "kenburns",
+    "from": {
+     "scale": 1.0,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.12,
+     "x": 0,
+     "y": -0.03
+    }
+   }
+  },
+  {
+   "id": "06",
+   "layers": [
+    {
+     "image": "scenes/06/back.webp",
+     "depth": 0.3
+    },
+    {
+     "image": "scenes/06/back2.webp",
+     "depth": 0.3,
+     "hidden": true
+    }
+   ],
+   "audio": {
+    "it": "audio/it/06.m4a",
+    "en": "audio/en/06.m4a"
+   },
+   "text": {
+    "it": [
+     {
+      "t": "Nella cameretta, i tre orsi trovarono Riccioli d'oro che dormiva nel lettino dell'Orsetto.",
+      "start": 0.6,
+      "end": 6.67
+     },
+     {
+      "t": "\"Chi dorme nel mio letto?\", chiese Papà Orso.",
+      "start": 7.12,
+      "end": 10.45
+     },
+     {
+      "t": "\"Chi dorme nel mio letto?\", chiese Mamma Orsa.",
+      "start": 10.9,
+      "end": 14.3
+     },
+     {
+      "t": "\"C'è una bambina nel mio letto!\", strillò felice l'Orsetto.",
+      "start": 14.75,
+      "end": 18.73
+     },
+     {
+      "t": "A quelle voci Riccioli d'oro aprì gli occhi e vide tre musi pelosi che la guardavano.",
+      "start": 19.18,
+      "end": 24.83
+     },
+     {
+      "t": "Che spavento!",
+      "start": 25.28,
+      "end": 27.15
+     },
+     {
+      "t": "Saltò giù dal letto e disse in fretta, con le guance rosse: \"Scusatemi, scusatemi tanto!",
+      "start": 27.6,
+      "end": 33.6
+     },
+     {
+      "t": "Ho mangiato la zuppa senza permesso, ho rotto la seggiola e ho dormito nel lettino.",
+      "start": 34.05,
+      "end": 39.58
+     },
+     {
+      "t": "Sono stata proprio maleducata.\"",
+      "start": 40.03,
+      "end": 42.95
+     },
+     {
+      "t": "Mamma Orsa la accarezzò e disse: \"Hai capito da sola.",
+      "start": 43.4,
+      "end": 47.4
+     },
+     {
+      "t": "L'importante è chiedere scusa.\"",
+      "start": 47.85,
+      "end": 50.63
+     },
+     {
+      "t": "E l'Orsetto le prese la mano: \"Vuoi giocare con me?\"",
+      "start": 51.08,
+      "end": 55.0
+     },
+     {
+      "t": "Riccioli d'oro annuì felice, e tutti insieme scesero in cucina: Papà Orso aggiustò la seggiolina con un chiodo e un martello, mentre Mamma Orsa preparò una nuova zuppa calda per tutti.",
+      "start": 55.45,
+      "end": 67.05,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "\"Sedetevi, è pronto!\", disse.",
+      "start": 67.5,
+      "end": 70.18
+     },
+     {
+      "t": "Mangiarono insieme ridendo, e Riccioli d'oro promise: \"Domani porto i fiori del mio giardino per farmi perdonare!\"",
+      "start": 70.63,
+      "end": 78.23
+     },
+     {
+      "t": "Da quel giorno Riccioli d'oro e l'Orsetto divennero grandi amici.",
+      "start": 78.68,
+      "end": 83.3
+     }
+    ],
+    "en": [
+     {
+      "t": "In the bedroom, the three bears found Goldilocks asleep in Baby Bear's bed.",
+      "start": 0.6,
+      "end": 5.88
+     },
+     {
+      "t": "\"Who is sleeping in my bed?\" asked Father Bear.",
+      "start": 6.33,
+      "end": 9.7
+     },
+     {
+      "t": "\"Who is sleeping in my bed?\" asked Mother Bear.",
+      "start": 10.15,
+      "end": 13.53
+     },
+     {
+      "t": "\"There is a little girl in my bed!\" squeaked Baby Bear happily.",
+      "start": 13.98,
+      "end": 18.08
+     },
+     {
+      "t": "At those voices Goldilocks opened her eyes and saw three furry faces looking at her.",
+      "start": 18.53,
+      "end": 24.75
+     },
+     {
+      "t": "What a fright!",
+      "start": 25.2,
+      "end": 26.85
+     },
+     {
+      "t": "She jumped out of bed and said quickly, with red cheeks: \"I am sorry, so very sorry!",
+      "start": 27.3,
+      "end": 33.28
+     },
+     {
+      "t": "I ate the porridge without asking, I broke the little chair and I slept in the bed.",
+      "start": 33.73,
+      "end": 39.15
+     },
+     {
+      "t": "I was really rude.\"",
+      "start": 39.6,
+      "end": 41.58
+     },
+     {
+      "t": "Mother Bear stroked her hair and said: \"You understood all by yourself.",
+      "start": 42.02,
+      "end": 46.62
+     },
+     {
+      "t": "Saying sorry is what matters.\"",
+      "start": 47.07,
+      "end": 49.55
+     },
+     {
+      "t": "And Baby Bear took her hand: \"Will you play with me?\"",
+      "start": 50.0,
+      "end": 53.6
+     },
+     {
+      "t": "Goldilocks nodded happily, and they all went down to the kitchen together: Father Bear mended the little chair with a nail and a hammer, while Mother Bear cooked a fresh hot porridge for everyone.",
+      "start": 54.05,
+      "end": 66.07,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "\"Sit down, it's ready!\" she said.",
+      "start": 66.52,
+      "end": 69.1
+     },
+     {
+      "t": "They ate together, laughing, and Goldilocks promised: \"Tomorrow I will bring flowers from my garden to make up for it!\"",
+      "start": 69.55,
+      "end": 77.27
+     },
+     {
+      "t": "From that day on, Goldilocks and Baby Bear became great friends.",
+      "start": 77.72,
+      "end": 82.35
+     }
+    ]
+   },
+   "camera": {
+    "type": "kenburns",
+    "from": {
+     "scale": 1.1,
+     "x": -0.03,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.1,
+     "x": 0.03,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "07",
+   "layers": [
+    {
+     "image": "scenes/07/back.webp",
+     "depth": 0.3
+    },
+    {
+     "image": "scenes/07/back2.webp",
+     "depth": 0.3,
+     "hidden": true
+    }
+   ],
+   "audio": {
+    "it": "audio/it/07.m4a",
+    "en": "audio/en/07.m4a"
+   },
+   "text": {
+    "it": [
+     {
+      "t": "Quella sera i tre orsi accompagnarono Riccioli d'oro fino al margine del bosco, dove la mamma e il papà la stavano già cercando.",
+      "start": 0.6,
+      "end": 9.07
+     },
+     {
+      "t": "L'Orsetto le teneva la mano e le mostrava la strada tra gli alberi, mentre Papà Orso illuminava il sentiero con una lanterna.",
+      "start": 9.52,
+      "end": 17.75
+     },
+     {
+      "t": "\"Guarda, conosco una scorciatoia!\", diceva l'Orsetto tutto fiero.",
+      "start": 18.2,
+      "end": 22.82
+     },
+     {
+      "t": "Mamma Orsa portava il cestino della bambina, riempito di mele e di miele per la sua famiglia.",
+      "start": 23.27,
+      "end": 29.75
+     },
+     {
+      "t": "Quando arrivarono al margine del bosco, la mamma e il papà corsero ad abbracciare Riccioli d'oro.",
+      "start": 30.2,
+      "end": 36.72
+     },
+     {
+      "t": "Che abbracci, che sorrisi!",
+      "start": 37.17,
+      "end": 39.72
+     },
+     {
+      "t": "Riccioli d'oro promise che sarebbe tornata a trovare l'Orsetto, e che da quel giorno avrebbe sempre chiesto permesso prima di toccare le cose degli altri.",
+      "start": 40.17,
+      "end": 50.42
+     },
+     {
+      "t": "Tornata a casa, cenò con la sua famiglia, si lavò i dentini e si infilò nel suo lettino caldo.",
+      "start": 50.88,
+      "end": 56.98
+     },
+     {
+      "t": "Dalla finestra entrava il profumo del bosco e si sentiva il verso dolce della civetta: \"Uuh, uuh.\"",
+      "start": 57.42,
+      "end": 64.1
+     },
+     {
+      "t": "Riccioli d'oro strinse il suo orsacchiotto, pensò al suo nuovo amico e si addormentò piano piano.",
+      "start": 64.55,
+      "end": 70.92,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "E adesso chiudi gli occhi anche tu.",
+      "start": 71.38,
+      "end": 74.22
+     },
+     {
+      "t": "Buonanotte.",
+      "start": 74.67,
+      "end": 76.45
+     }
+    ],
+    "en": [
+     {
+      "t": "That evening the three bears walked Goldilocks back to the edge of the wood, where her mother and father were already looking for her.",
+      "start": 0.6,
+      "end": 8.32
+     },
+     {
+      "t": "Baby Bear held her hand and showed her the way between the trees, while Father Bear lit the path with a lantern.",
+      "start": 8.77,
+      "end": 15.92
+     },
+     {
+      "t": "\"Look, I know a shortcut!\" said Baby Bear proudly.",
+      "start": 16.38,
+      "end": 20.05
+     },
+     {
+      "t": "Mother Bear carried the little girl's basket, filled with apples and honey for her family.",
+      "start": 20.5,
+      "end": 26.27
+     },
+     {
+      "t": "When they reached the edge of the wood, her mother and father ran to hug Goldilocks.",
+      "start": 26.73,
+      "end": 31.88
+     },
+     {
+      "t": "What hugs, what smiles!",
+      "start": 32.33,
+      "end": 34.4
+     },
+     {
+      "t": "Goldilocks promised she would come back to visit Baby Bear, and that from that day on she would always ask permission before touching other people's things.",
+      "start": 34.85,
+      "end": 44.67
+     },
+     {
+      "t": "Back home, she had supper with her family, brushed her little teeth and slipped into her warm bed.",
+      "start": 45.12,
+      "end": 51.27
+     },
+     {
+      "t": "Through the window came the scent of the wood, and the soft call of the owl could be heard: \"Twit, twoo.\"",
+      "start": 51.73,
+      "end": 58.05
+     },
+     {
+      "t": "Goldilocks hugged her teddy bear, thought of her new friend and drifted gently to sleep.",
+      "start": 58.5,
+      "end": 64.38,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "And now you close your eyes too.",
+      "start": 64.83,
+      "end": 67.17
+     },
+     {
+      "t": "Goodnight.",
+      "start": 67.62,
+      "end": 69.25
+     }
+    ]
+   },
+   "camera": {
+    "type": "kenburns",
+    "from": {
+     "scale": 1.0,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.12,
+     "x": 0,
+     "y": -0.03
+    }
+   }
+  }
+ ],
+ "minutes": 10
+}

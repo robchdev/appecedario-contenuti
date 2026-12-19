@@ -1,0 +1,873 @@
+{
+ "id": "cicala-e-formica",
+ "version": 1,
+ "kind": "fable",
+ "free": false,
+ "title": {
+  "it": "La cicala e la formica",
+  "en": "The Grasshopper and the Ant"
+ },
+ "credits": {
+  "it": "Liberamente ispirata alle favole di Esopo e di Jean de La Fontaine.",
+  "en": "Freely adapted from the fables by Aesop and Jean de La Fontaine."
+ },
+ "cover": "cover.webp",
+ "scenes": [
+  {
+   "id": "01",
+   "layers": [
+    {
+     "image": "scenes/01/back.webp",
+     "depth": 0.3
+    },
+    {
+     "image": "scenes/01/back2.webp",
+     "depth": 0.3,
+     "hidden": true
+    }
+   ],
+   "audio": {
+    "it": "audio/it/01.m4a",
+    "en": "audio/en/01.m4a"
+   },
+   "text": {
+    "it": [
+     {
+      "t": "Era estate, e il prato era verde e pieno di fiori.",
+      "start": 0.6,
+      "end": 4.35
+     },
+     {
+      "t": "Il sole splendeva alto nel cielo e le spighe di grano ondeggiavano al vento come un mare d'oro.",
+      "start": 4.8,
+      "end": 11.12
+     },
+     {
+      "t": "Sotto una foglia grande viveva una cicala allegra, con le ali trasparenti e il violino sempre pronto.",
+      "start": 11.57,
+      "end": 18.4
+     },
+     {
+      "t": "Suonava tutto il giorno: \"Fri-fri, fri-fri!\", e cantava canzoni che facevano ballare le farfalle.",
+      "start": 18.85,
+      "end": 25.5
+     },
+     {
+      "t": "Poco lontano, in un formicaio sotto un sasso, viveva una famiglia di formiche laboriose, piccole e nere, che lavoravano senza sosta.",
+      "start": 25.95,
+      "end": 34.75
+     },
+     {
+      "t": "Andavano avanti e indietro in fila indiana, trasportando chicchi di grano più grandi di loro, e li mettevano al sicuro nella dispensa.",
+      "start": 35.2,
+      "end": 43.93
+     },
+     {
+      "t": "\"Uno, due, uno, due!\", dicevano marciando.",
+      "start": 44.38,
+      "end": 47.67
+     },
+     {
+      "t": "Le farfalle ballavano intorno alla cicala e le api ronzavano contente tra i fiori.",
+      "start": 48.12,
+      "end": 54.0,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "Che allegria in quel prato d'estate!",
+      "start": 54.45,
+      "end": 57.5
+     },
+     {
+      "t": "Ma le formiche non si fermavano mai: marciavano, marciavano, dal campo alla dispensa e dalla dispensa al campo.",
+      "start": 57.95,
+      "end": 65.5
+     },
+     {
+      "t": "La cicala le guardava e rideva: \"Che fatica!",
+      "start": 65.95,
+      "end": 69.55
+     },
+     {
+      "t": "Con questo bel sole, venite a cantare con me!\"",
+      "start": 70.0,
+      "end": 73.53
+     }
+    ],
+    "en": [
+     {
+      "t": "It was summer, and the meadow was green and full of flowers.",
+      "start": 0.6,
+      "end": 4.52
+     },
+     {
+      "t": "The sun shone high in the sky and the ears of wheat swayed in the wind like a golden sea.",
+      "start": 4.97,
+      "end": 10.93
+     },
+     {
+      "t": "Under a big leaf lived a merry grasshopper, with see-through wings and his violin always ready.",
+      "start": 11.38,
+      "end": 18.05
+     },
+     {
+      "t": "He played all day long: \"Chirp-chirp, chirp-chirp!\", and sang songs that made the butterflies dance.",
+      "start": 18.5,
+      "end": 24.9
+     },
+     {
+      "t": "Not far away, in an anthill under a stone, lived a family of hardworking ants, tiny and black, who worked without stopping.",
+      "start": 25.35,
+      "end": 33.67
+     },
+     {
+      "t": "They marched back and forth in single file, carrying grains of wheat bigger than themselves, and stored them safely in the pantry.",
+      "start": 34.12,
+      "end": 42.6
+     },
+     {
+      "t": "\"One, two, one, two!\" they said as they marched.",
+      "start": 43.05,
+      "end": 46.47
+     },
+     {
+      "t": "The butterflies danced around the grasshopper and the bees buzzed happily among the flowers.",
+      "start": 46.92,
+      "end": 52.95,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "What joy in that summer meadow!",
+      "start": 53.4,
+      "end": 55.82
+     },
+     {
+      "t": "But the ants never stopped: they marched and marched, from the field to the pantry and from the pantry to the field.",
+      "start": 56.27,
+      "end": 63.52
+     },
+     {
+      "t": "The grasshopper watched them and laughed: \"What hard work!",
+      "start": 63.98,
+      "end": 67.8
+     },
+     {
+      "t": "With this lovely sunshine, come and sing with me!\"",
+      "start": 68.25,
+      "end": 71.75
+     }
+    ]
+   },
+   "camera": {
+    "type": "kenburns",
+    "from": {
+     "scale": 1.0,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.12,
+     "x": 0,
+     "y": -0.03
+    }
+   }
+  },
+  {
+   "id": "02",
+   "layers": [
+    {
+     "image": "scenes/02/back.webp",
+     "depth": 0.3
+    },
+    {
+     "image": "scenes/02/back2.webp",
+     "depth": 0.3,
+     "hidden": true
+    }
+   ],
+   "audio": {
+    "it": "audio/it/02.m4a",
+    "en": "audio/en/02.m4a"
+   },
+   "text": {
+    "it": [
+     {
+      "t": "Una formichina si fermò a riposare un momento e disse alla cicala: \"Vieni ad aiutarci!",
+      "start": 0.6,
+      "end": 6.72
+     },
+     {
+      "t": "L'inverno arriverà, e allora avremo bisogno di tanto cibo.\"",
+      "start": 7.17,
+      "end": 11.6
+     },
+     {
+      "t": "Ma la cicala fece una risata e riprese a suonare il suo violino: \"Fri-fri!",
+      "start": 12.05,
+      "end": 17.38
+     },
+     {
+      "t": "L'inverno è lontano, lontanissimo!",
+      "start": 17.83,
+      "end": 20.85
+     },
+     {
+      "t": "Adesso si canta e si balla!\"",
+      "start": 21.3,
+      "end": 23.95
+     },
+     {
+      "t": "E così passarono i giorni: le formiche lavoravano dalla mattina alla sera, mentre la cicala suonava, cantava e faceva i salti tra i fili d'erba.",
+      "start": 24.4,
+      "end": 34.1
+     },
+     {
+      "t": "A volte le formiche si fermavano ad ascoltare la sua musica, perché era davvero bella, e battevano le zampette a tempo.",
+      "start": 34.55,
+      "end": 42.55,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "\"Bravo!\", dicevano.",
+      "start": 43.0,
+      "end": 45.12
+     },
+     {
+      "t": "\"Ma adesso torniamo al lavoro!\"",
+      "start": 45.58,
+      "end": 48.3
+     },
+     {
+      "t": "E la cicala rispondeva: \"Domani, domani!",
+      "start": 48.75,
+      "end": 52.08
+     },
+     {
+      "t": "Oggi si fa festa!\"",
+      "start": 52.52,
+      "end": 54.73
+     },
+     {
+      "t": "E il sole continuava a splendere sul prato dorato.",
+      "start": 55.17,
+      "end": 59.07
+     }
+    ],
+    "en": [
+     {
+      "t": "One little ant stopped to rest for a moment and said to the grasshopper: \"Come and help us!",
+      "start": 0.6,
+      "end": 6.45
+     },
+     {
+      "t": "Winter will come, and then we will need lots of food.\"",
+      "start": 6.9,
+      "end": 10.62
+     },
+     {
+      "t": "But the grasshopper laughed and went back to playing his violin: \"Chirp-chirp!",
+      "start": 11.07,
+      "end": 16.12
+     },
+     {
+      "t": "Winter is far, far away!",
+      "start": 16.57,
+      "end": 18.82
+     },
+     {
+      "t": "Now is the time to sing and dance!\"",
+      "start": 19.27,
+      "end": 22.0
+     },
+     {
+      "t": "And so the days went by: the ants worked from morning to night, while the grasshopper played, sang and hopped between the blades of grass.",
+      "start": 22.45,
+      "end": 31.4
+     },
+     {
+      "t": "Sometimes the ants stopped to listen to his music, because it was truly beautiful, and tapped their little feet in time.",
+      "start": 31.85,
+      "end": 39.45,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "\"Well done!\" they said.",
+      "start": 39.9,
+      "end": 42.07
+     },
+     {
+      "t": "\"But now back to work!\"",
+      "start": 42.52,
+      "end": 44.48
+     },
+     {
+      "t": "And the grasshopper answered: \"Tomorrow, tomorrow!",
+      "start": 44.92,
+      "end": 48.5
+     },
+     {
+      "t": "Today we celebrate!\"",
+      "start": 48.95,
+      "end": 50.97
+     },
+     {
+      "t": "And the sun kept shining on the golden meadow.",
+      "start": 51.42,
+      "end": 54.42
+     }
+    ]
+   },
+   "camera": {
+    "type": "kenburns",
+    "from": {
+     "scale": 1.1,
+     "x": -0.03,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.1,
+     "x": 0.03,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "03",
+   "layers": [
+    {
+     "image": "scenes/03/back.webp",
+     "depth": 0.3
+    },
+    {
+     "image": "scenes/03/back2.webp",
+     "depth": 0.3,
+     "hidden": true
+    }
+   ],
+   "audio": {
+    "it": "audio/it/03.m4a",
+    "en": "audio/en/03.m4a"
+   },
+   "text": {
+    "it": [
+     {
+      "t": "Poi venne l'autunno.",
+      "start": 0.6,
+      "end": 2.77
+     },
+     {
+      "t": "Le foglie diventarono gialle e rosse e cominciarono a cadere dagli alberi, una dopo l'altra: plif, plof!",
+      "start": 3.23,
+      "end": 10.0
+     },
+     {
+      "t": "Il vento divenne più fresco e il sole non scaldava più come prima.",
+      "start": 10.45,
+      "end": 15.18
+     },
+     {
+      "t": "Le formiche fecero gli ultimi viaggi, in fretta in fretta, per riempire la dispensa fino all'orlo.",
+      "start": 15.62,
+      "end": 22.2
+     },
+     {
+      "t": "La cicala, invece, suonava sempre meno: le sue zampette erano fredde e il suo violino stonava un pochino.",
+      "start": 22.65,
+      "end": 29.95
+     },
+     {
+      "t": "\"Brrr!\", diceva stringendosi nelle ali.",
+      "start": 30.4,
+      "end": 34.07
+     },
+     {
+      "t": "\"Che freddo è arrivato!\"",
+      "start": 34.52,
+      "end": 36.9
+     },
+     {
+      "t": "Guardò il formicaio pieno di cibo e sospirò.",
+      "start": 37.35,
+      "end": 41.0
+     },
+     {
+      "t": "Non aveva messo da parte niente, nemmeno un chicco di grano.",
+      "start": 41.45,
+      "end": 45.78
+     },
+     {
+      "t": "E una sera cadde la prima neve, leggera leggera, che coprì il prato come una coperta bianca.",
+      "start": 46.23,
+      "end": 52.62,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "L'inverno era arrivato davvero.",
+      "start": 53.08,
+      "end": 55.9
+     }
+    ],
+    "en": [
+     {
+      "t": "Then autumn came.",
+      "start": 0.6,
+      "end": 2.52
+     },
+     {
+      "t": "The leaves turned yellow and red and began to fall from the trees, one after another: flip, flop!",
+      "start": 2.98,
+      "end": 9.82
+     },
+     {
+      "t": "The wind grew cooler and the sun no longer warmed as before.",
+      "start": 10.28,
+      "end": 14.88
+     },
+     {
+      "t": "The ants made their last trips, quick, quick, to fill the pantry right to the top.",
+      "start": 15.32,
+      "end": 20.52
+     },
+     {
+      "t": "The grasshopper, instead, played less and less: his little feet were cold and his violin sounded a little out of tune.",
+      "start": 20.98,
+      "end": 29.12
+     },
+     {
+      "t": "\"Brrr!\" he said, wrapping his wings tight.",
+      "start": 29.58,
+      "end": 33.33
+     },
+     {
+      "t": "\"How cold it has grown!\"",
+      "start": 33.78,
+      "end": 35.9
+     },
+     {
+      "t": "He looked at the anthill full of food and sighed.",
+      "start": 36.35,
+      "end": 39.53
+     },
+     {
+      "t": "He had saved nothing at all, not even one grain of wheat.",
+      "start": 39.98,
+      "end": 43.95
+     },
+     {
+      "t": "And one evening the first snow fell, soft and light, covering the meadow like a white blanket.",
+      "start": 44.4,
+      "end": 50.58,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "Winter had truly arrived.",
+      "start": 51.03,
+      "end": 53.38
+     }
+    ]
+   },
+   "camera": {
+    "type": "kenburns",
+    "from": {
+     "scale": 1.0,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.12,
+     "x": 0,
+     "y": -0.03
+    }
+   }
+  },
+  {
+   "id": "04",
+   "layers": [
+    {
+     "image": "scenes/04/back.webp",
+     "depth": 0.3
+    },
+    {
+     "image": "scenes/04/back2.webp",
+     "depth": 0.3,
+     "hidden": true
+    }
+   ],
+   "audio": {
+    "it": "audio/it/04.m4a",
+    "en": "audio/en/04.m4a"
+   },
+   "text": {
+    "it": [
+     {
+      "t": "L'inverno fu lungo e bianco.",
+      "start": 0.6,
+      "end": 3.3
+     },
+     {
+      "t": "La neve copriva tutto e la cicala tremava dal freddo, con la pancia vuota che brontolava: \"Grrr, grrr.\"",
+      "start": 3.75,
+      "end": 11.9
+     },
+     {
+      "t": "Non aveva più niente da mangiare e non sapeva dove andare.",
+      "start": 12.35,
+      "end": 16.62
+     },
+     {
+      "t": "Allora, piano piano, bussò alla porta del formicaio: toc, toc, toc.",
+      "start": 17.07,
+      "end": 21.82
+     },
+     {
+      "t": "\"Chi è?\", chiesero le formiche.",
+      "start": 22.27,
+      "end": 24.75
+     },
+     {
+      "t": "\"Sono io, la cicala\", disse con la vocina debole.",
+      "start": 25.2,
+      "end": 28.97
+     },
+     {
+      "t": "\"Ho fame e ho freddo.",
+      "start": 29.42,
+      "end": 31.52
+     },
+     {
+      "t": "Mi date un pochino da mangiare?\"",
+      "start": 31.97,
+      "end": 34.75
+     },
+     {
+      "t": "Le formiche si guardarono.",
+      "start": 35.2,
+      "end": 37.8
+     },
+     {
+      "t": "Si ricordavano dell'estate, quando la cicala rideva di loro.",
+      "start": 38.25,
+      "end": 42.55
+     },
+     {
+      "t": "Ma la formichina dal fiocco rosso disse: \"Ricordi quando ci facevi ridere con le tue belle canzoni?",
+      "start": 43.0,
+      "end": 49.85
+     },
+     {
+      "t": "Adesso tocca a noi aiutarti!\"",
+      "start": 50.3,
+      "end": 53.0
+     },
+     {
+      "t": "E tutte le formiche annuirono insieme.",
+      "start": 53.45,
+      "end": 56.67
+     },
+     {
+      "t": "Ma erano buone e generose, e dissero: \"Entra pure, c'è posto per tutti!\"",
+      "start": 57.12,
+      "end": 62.22
+     },
+     {
+      "t": "Aprirono la porta, fecero entrare la cicala tremante e le diedero una zuppa calda e un pezzo di pane.",
+      "start": 62.67,
+      "end": 69.47,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "La cicala mangiò e pianse di gioia: \"Grazie, grazie!",
+      "start": 69.92,
+      "end": 73.97
+     },
+     {
+      "t": "Non dimenticherò mai la vostra bontà!\"",
+      "start": 74.42,
+      "end": 77.47
+     }
+    ],
+    "en": [
+     {
+      "t": "The winter was long and white.",
+      "start": 0.6,
+      "end": 2.95
+     },
+     {
+      "t": "Snow covered everything and the grasshopper shivered with cold, his empty tummy rumbling: \"Grumble, grumble.\"",
+      "start": 3.4,
+      "end": 11.25
+     },
+     {
+      "t": "He had nothing left to eat and did not know where to go.",
+      "start": 11.7,
+      "end": 15.4
+     },
+     {
+      "t": "So, slowly, slowly, he knocked on the door of the anthill: knock, knock, knock.",
+      "start": 15.85,
+      "end": 21.23
+     },
+     {
+      "t": "\"Who is it?\" asked the ants.",
+      "start": 21.68,
+      "end": 24.07
+     },
+     {
+      "t": "\"It is me, the grasshopper,\" he said in a weak little voice.",
+      "start": 24.53,
+      "end": 28.78
+     },
+     {
+      "t": "\"I am hungry and cold.",
+      "start": 29.23,
+      "end": 31.43
+     },
+     {
+      "t": "Will you give me a little something to eat?\"",
+      "start": 31.88,
+      "end": 34.58
+     },
+     {
+      "t": "The ants looked at each other.",
+      "start": 35.02,
+      "end": 37.32
+     },
+     {
+      "t": "They remembered the summer, when the grasshopper laughed at them.",
+      "start": 37.77,
+      "end": 41.73
+     },
+     {
+      "t": "But the little ant with the red bow said: \"Do you remember how you made us laugh with your lovely songs?",
+      "start": 42.17,
+      "end": 48.38
+     },
+     {
+      "t": "Now it is our turn to help you!\"",
+      "start": 48.82,
+      "end": 51.37
+     },
+     {
+      "t": "And all the ants nodded together.",
+      "start": 51.82,
+      "end": 54.37
+     },
+     {
+      "t": "But they were kind and generous, and they said: \"Come in, there is room for everyone!\"",
+      "start": 54.82,
+      "end": 60.37
+     },
+     {
+      "t": "They opened the door, let the trembling grasshopper in and gave him a hot soup and a piece of bread.",
+      "start": 60.82,
+      "end": 67.38,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "The grasshopper ate and cried with joy: \"Thank you, thank you!",
+      "start": 67.82,
+      "end": 71.77
+     },
+     {
+      "t": "I will never forget your kindness!\"",
+      "start": 72.22,
+      "end": 74.82
+     }
+    ]
+   },
+   "camera": {
+    "type": "kenburns",
+    "from": {
+     "scale": 1.1,
+     "x": -0.03,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.1,
+     "x": 0.03,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "05",
+   "layers": [
+    {
+     "image": "scenes/05/back.webp",
+     "depth": 0.3
+    },
+    {
+     "image": "scenes/05/back2.webp",
+     "depth": 0.3,
+     "hidden": true
+    }
+   ],
+   "audio": {
+    "it": "audio/it/05.m4a",
+    "en": "audio/en/05.m4a"
+   },
+   "text": {
+    "it": [
+     {
+      "t": "Per tutto l'inverno la cicala restò con le formiche nella loro casetta calda, vicino al camino che crepitava piano.",
+      "start": 0.6,
+      "end": 8.3
+     },
+     {
+      "t": "Ogni sera, dopo cena, prendeva il suo violino e suonava per ringraziarle: dolci melodie che facevano sognare tutti.",
+      "start": 8.75,
+      "end": 16.55
+     },
+     {
+      "t": "Le formiche ascoltavano felici e battevano le zampette a tempo, e la piccola dispensa sembrava una sala da concerto.",
+      "start": 17.0,
+      "end": 25.1
+     },
+     {
+      "t": "\"La tua musica scalda il cuore come il fuoco scalda la casa\", disse la formichina.",
+      "start": 25.55,
+      "end": 30.97
+     },
+     {
+      "t": "E la cicala promise: \"La prossima estate lavorerò anch'io, e canteremo insieme!\"",
+      "start": 31.42,
+      "end": 37.07
+     },
+     {
+      "t": "Quando arrivò la primavera, erano diventati amici per sempre.",
+      "start": 37.52,
+      "end": 41.98,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "Chi lavora è saggio, e chi condivide è ancora più buono.",
+      "start": 42.42,
+      "end": 46.55
+     },
+     {
+      "t": "Buonanotte.",
+      "start": 47.0,
+      "end": 48.77
+     }
+    ],
+    "en": [
+     {
+      "t": "All winter long the grasshopper stayed with the ants in their warm little house, beside the fireplace that crackled softly.",
+      "start": 0.6,
+      "end": 8.57
+     },
+     {
+      "t": "Every evening, after supper, he took his violin and played to thank them: sweet melodies that gave everyone lovely dreams.",
+      "start": 9.02,
+      "end": 17.42
+     },
+     {
+      "t": "The ants listened happily and tapped their little feet in time, and the tiny pantry felt like a concert hall.",
+      "start": 17.88,
+      "end": 25.18
+     },
+     {
+      "t": "\"Your music warms our hearts the way the fire warms our home,\" said the little ant.",
+      "start": 25.62,
+      "end": 30.7
+     },
+     {
+      "t": "And the grasshopper promised: \"Next summer I will work too, and we will sing together!\"",
+      "start": 31.15,
+      "end": 36.75
+     },
+     {
+      "t": "When spring came, they had become friends for ever.",
+      "start": 37.2,
+      "end": 40.7,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "Working hard is wise, and sharing is even kinder.",
+      "start": 41.15,
+      "end": 44.92
+     },
+     {
+      "t": "Goodnight.",
+      "start": 45.38,
+      "end": 47.0
+     }
+    ]
+   },
+   "camera": {
+    "type": "kenburns",
+    "from": {
+     "scale": 1.0,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.12,
+     "x": 0,
+     "y": -0.03
+    }
+   }
+  }
+ ],
+ "minutes": 5
+}

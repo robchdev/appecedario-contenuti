@@ -1,0 +1,1351 @@
+{
+ "id": "cappuccetto-rosso",
+ "version": 1,
+ "kind": "fairy",
+ "free": false,
+ "title": {
+  "it": "Cappuccetto Rosso",
+  "en": "Little Red Riding Hood"
+ },
+ "credits": {
+  "it": "Liberamente ispirata alle fiabe dei fratelli Grimm e di Charles Perrault.",
+  "en": "Freely adapted from the tales by the Brothers Grimm and Charles Perrault."
+ },
+ "cover": "cover.webp",
+ "scenes": [
+  {
+   "id": "01",
+   "layers": [
+    {
+     "image": "scenes/01/back.webp",
+     "depth": 0.3
+    },
+    {
+     "image": "scenes/01/back2.webp",
+     "depth": 0.3,
+     "hidden": true
+    }
+   ],
+   "audio": {
+    "it": "audio/it/01.m4a",
+    "en": "audio/en/01.m4a"
+   },
+   "text": {
+    "it": [
+     {
+      "t": "C'era una volta una bambina dolce e sorridente, che tutti chiamavano Cappuccetto Rosso perché portava sempre una mantellina rossa con il cappuccio, regalatale dalla sua nonna.",
+      "start": 0.6,
+      "end": 11.88
+     },
+     {
+      "t": "Viveva con la mamma in una casetta bianca ai margini del bosco, circondata da girasoli gialli e farfalle colorate.",
+      "start": 12.32,
+      "end": 20.2
+     },
+     {
+      "t": "Una mattina di primavera la mamma preparò un cestino con pane caldo, marmellata di fragole e una bottiglia di latte fresco.",
+      "start": 20.65,
+      "end": 28.8
+     },
+     {
+      "t": "\"Porta questo alla nonna, che non si sente molto bene\", disse, baciandola sulla fronte.",
+      "start": 29.25,
+      "end": 34.88
+     },
+     {
+      "t": "\"Resta sul sentiero, non fermarti con nessuno e torna prima che faccia buio.\"",
+      "start": 35.33,
+      "end": 40.68
+     },
+     {
+      "t": "Cappuccetto Rosso annuì, prese il cestino con le sue manine e uscì saltellando nella luce del sole.",
+      "start": 41.12,
+      "end": 47.6
+     },
+     {
+      "t": "\"Non ti preoccupare, mamma!\", disse.",
+      "start": 48.05,
+      "end": 51.12
+     },
+     {
+      "t": "\"Andrò dritta dritta dalla nonna!\"",
+      "start": 51.57,
+      "end": 54.47
+     },
+     {
+      "t": "La mamma la guardò andare e le mandò un bacio con la mano.",
+      "start": 54.92,
+      "end": 59.07
+     },
+     {
+      "t": "Il gatto rosso del cortile la seguì fino al cancello, facendo le fusa: \"Miao!\"",
+      "start": 59.52,
+      "end": 65.08
+     },
+     {
+      "t": "Cappuccetto Rosso gli accarezzò la testa e gli promise: \"Torno presto!\"",
+      "start": 65.53,
+      "end": 70.38
+     },
+     {
+      "t": "Poi si incamminò lungo il sentiero, con il cestino che dondolava al braccio e la mantellina rossa che svolazzava leggera nel vento della primavera.",
+      "start": 70.83,
+      "end": 80.3,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     }
+    ],
+    "en": [
+     {
+      "t": "Once upon a time there was a sweet, smiling little girl whom everyone called Little Red Riding Hood, because she always wore a red cloak with a hood, given to her by her grandmother.",
+      "start": 0.6,
+      "end": 12.3
+     },
+     {
+      "t": "She lived with her mother in a white cottage at the edge of the wood, surrounded by yellow sunflowers and colourful butterflies.",
+      "start": 12.75,
+      "end": 20.8
+     },
+     {
+      "t": "One spring morning her mother prepared a basket with warm bread, strawberry jam and a bottle of fresh milk.",
+      "start": 21.25,
+      "end": 28.62
+     },
+     {
+      "t": "\"Take this to Grandma, who is not feeling very well,\" she said, kissing her on the forehead.",
+      "start": 29.07,
+      "end": 34.98
+     },
+     {
+      "t": "\"Stay on the path, do not stop with anyone, and come back before it gets dark.\"",
+      "start": 35.42,
+      "end": 40.67
+     },
+     {
+      "t": "Little Red Riding Hood nodded, took the basket in her little hands and skipped out into the sunshine.",
+      "start": 41.12,
+      "end": 47.75
+     },
+     {
+      "t": "\"Don't worry, Mummy!\" she said.",
+      "start": 48.2,
+      "end": 50.65
+     },
+     {
+      "t": "\"I will go straight, straight to Grandma's!\"",
+      "start": 51.1,
+      "end": 53.95
+     },
+     {
+      "t": "Her mother watched her go and blew her a kiss.",
+      "start": 54.4,
+      "end": 57.52
+     },
+     {
+      "t": "The red farm cat followed her to the gate, purring: \"Miaow!\"",
+      "start": 57.98,
+      "end": 62.33
+     },
+     {
+      "t": "Little Red Riding Hood stroked his head and promised: \"I'll be back soon!\"",
+      "start": 62.77,
+      "end": 67.67
+     },
+     {
+      "t": "Then she set off along the path, with the basket swinging on her arm and her red cloak fluttering lightly in the spring breeze.",
+      "start": 68.12,
+      "end": 76.1,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     }
+    ]
+   },
+   "camera": {
+    "type": "kenburns",
+    "from": {
+     "scale": 1.0,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.12,
+     "x": 0,
+     "y": -0.03
+    }
+   }
+  },
+  {
+   "id": "02",
+   "layers": [
+    {
+     "image": "scenes/02/back.webp",
+     "depth": 0.3
+    },
+    {
+     "image": "scenes/02/back2.webp",
+     "depth": 0.3,
+     "hidden": true
+    }
+   ],
+   "audio": {
+    "it": "audio/it/02.m4a",
+    "en": "audio/en/02.m4a"
+   },
+   "text": {
+    "it": [
+     {
+      "t": "Il sentiero attraversava tutto il bosco, tra alberi alti e verdi che facevano ombra fresca.",
+      "start": 0.6,
+      "end": 6.88
+     },
+     {
+      "t": "Cappuccetto Rosso camminava cantando piano la sua canzone: \"La-la-la, dalla nonna vado già!\"",
+      "start": 7.33,
+      "end": 13.53
+     },
+     {
+      "t": "Gli scoiattoli saltavano da un ramo all'altro, e un pettirosso la seguiva volando di cespuglio in cespuglio.",
+      "start": 13.98,
+      "end": 21.0
+     },
+     {
+      "t": "A un tratto, da dietro un grande albero, uscì un lupo grigio con gli occhi gialli e la coda lunga.",
+      "start": 21.45,
+      "end": 27.48
+     },
+     {
+      "t": "Cappuccetto Rosso non aveva paura, perché non sapeva quanto fosse furbo.",
+      "start": 27.93,
+      "end": 32.93
+     },
+     {
+      "t": "\"Buongiorno, piccola!\", disse il lupo con un sorriso finto.",
+      "start": 33.38,
+      "end": 37.63
+     },
+     {
+      "t": "\"Dove vai con quel bel cestino?\"",
+      "start": 38.08,
+      "end": 40.95
+     },
+     {
+      "t": "\"Vado dalla mia nonna, che abita dall'altra parte del bosco\", rispose la bambina.",
+      "start": 41.4,
+      "end": 46.78
+     },
+     {
+      "t": "\"E dimmi\", chiese il lupo leccandosi i baffi, \"dov'è la casa della tua nonna?\"",
+      "start": 47.23,
+      "end": 52.25
+     },
+     {
+      "t": "\"È la casetta con le persiane azzurre, proprio in fondo al sentiero\", disse Cappuccetto Rosso.",
+      "start": 52.7,
+      "end": 58.83
+     },
+     {
+      "t": "\"È circondata dai girasoli e ha un gatto bianco che dorme sulla finestra.\"",
+      "start": 59.28,
+      "end": 64.48
+     },
+     {
+      "t": "\"Oh, che bella casetta!\", disse il lupo, e gli occhi gli brillarono.",
+      "start": 64.93,
+      "end": 69.3
+     },
+     {
+      "t": "Poi guardò l'orologio del campanile lontano e pensò in fretta: se correva per la scorciatoia, sarebbe arrivato molto prima della bambina.",
+      "start": 69.75,
+      "end": 78.73
+     },
+     {
+      "t": "\"Buona passeggiata, piccola!\", disse con un inchino buffo.",
+      "start": 79.18,
+      "end": 83.23
+     },
+     {
+      "t": "E il lupo scodinzolò e sparì tra gli alberi: aveva già in mente un brutto piano.",
+      "start": 83.68,
+      "end": 89.28,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     }
+    ],
+    "en": [
+     {
+      "t": "The path crossed the whole wood, between tall green trees that gave cool shade.",
+      "start": 0.6,
+      "end": 5.72
+     },
+     {
+      "t": "Little Red Riding Hood walked along softly singing her song: \"La-la-la, to Grandma's I go!\"",
+      "start": 6.17,
+      "end": 12.88
+     },
+     {
+      "t": "Squirrels jumped from branch to branch, and a robin followed her, flying from bush to bush.",
+      "start": 13.32,
+      "end": 19.45
+     },
+     {
+      "t": "Suddenly, from behind a big tree, out came a grey wolf with yellow eyes and a long tail.",
+      "start": 19.9,
+      "end": 26.12
+     },
+     {
+      "t": "Little Red Riding Hood was not afraid, because she did not know how sly he was.",
+      "start": 26.57,
+      "end": 32.12
+     },
+     {
+      "t": "\"Good morning, little one!\" said the wolf with a fake smile.",
+      "start": 32.58,
+      "end": 36.53
+     },
+     {
+      "t": "\"Where are you going with that lovely basket?\"",
+      "start": 36.98,
+      "end": 39.93
+     },
+     {
+      "t": "\"I am going to my grandma, who lives on the other side of the wood,\" answered the little girl.",
+      "start": 40.38,
+      "end": 46.33
+     },
+     {
+      "t": "\"And tell me,\" asked the wolf, licking his whiskers, \"where is your grandma's house?\"",
+      "start": 46.77,
+      "end": 52.3
+     },
+     {
+      "t": "\"It is the cottage with the blue shutters, right at the end of the path,\" said Little Red Riding Hood.",
+      "start": 52.75,
+      "end": 59.12
+     },
+     {
+      "t": "\"It is surrounded by sunflowers, and a white cat sleeps on the windowsill.\"",
+      "start": 59.58,
+      "end": 64.53
+     },
+     {
+      "t": "\"Oh, what a lovely cottage!\" said the wolf, and his eyes gleamed.",
+      "start": 64.98,
+      "end": 69.38
+     },
+     {
+      "t": "Then he glanced at the distant church clock and thought quickly: if he ran by the shortcut, he would arrive well before the little girl.",
+      "start": 69.83,
+      "end": 78.15
+     },
+     {
+      "t": "\"Enjoy your walk, little one!\" he said with a funny bow.",
+      "start": 78.6,
+      "end": 82.5
+     },
+     {
+      "t": "And the wolf wagged his tail and vanished among the trees: he already had a naughty plan in mind.",
+      "start": 82.95,
+      "end": 89.42,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     }
+    ]
+   },
+   "camera": {
+    "type": "kenburns",
+    "from": {
+     "scale": 1.1,
+     "x": -0.03,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.1,
+     "x": 0.03,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "03",
+   "layers": [
+    {
+     "image": "scenes/03/back.webp",
+     "depth": 0.3
+    },
+    {
+     "image": "scenes/03/back2.webp",
+     "depth": 0.3,
+     "hidden": true
+    }
+   ],
+   "audio": {
+    "it": "audio/it/03.m4a",
+    "en": "audio/en/03.m4a"
+   },
+   "text": {
+    "it": [
+     {
+      "t": "Il lupo fece un bel sorriso e disse: \"Che bei fiori ci sono in quel prato laggiù!",
+      "start": 0.6,
+      "end": 6.3
+     },
+     {
+      "t": "Perché non ne raccogli un mazzetto per la tua nonna?",
+      "start": 6.75,
+      "end": 10.43
+     },
+     {
+      "t": "Le piaceranno tantissimo.\"",
+      "start": 10.88,
+      "end": 13.5
+     },
+     {
+      "t": "Cappuccetto Rosso guardò il prato pieno di margherite bianche, papaveri rossi e campanule blu, e pensò che fosse una bellissima idea.",
+      "start": 13.95,
+      "end": 22.35
+     },
+     {
+      "t": "\"Oh, che fiori meravigliosi!\", disse, e corse a raccoglierli uno a uno: un fiore per la nonna, un fiore per la mamma, un fiore per sé.",
+      "start": 22.8,
+      "end": 30.87
+     },
+     {
+      "t": "\"Questo è giallo come il sole, questo è rosso come il mio cappuccetto!\"",
+      "start": 31.32,
+      "end": 35.9
+     },
+     {
+      "t": "Rideva e cantava, e non si accorse che il tempo passava.",
+      "start": 36.35,
+      "end": 40.5
+     },
+     {
+      "t": "Raccolse anche una piuma caduta da un uccellino e la mise dietro l'orecchio, come un cappello da esploratrice.",
+      "start": 40.95,
+      "end": 48.07
+     },
+     {
+      "t": "Poi vide una fila di formiche che trasportavano una briciola e le salutò: \"Buon lavoro!\"",
+      "start": 48.52,
+      "end": 54.3
+     },
+     {
+      "t": "Le farfalle le volavano intorno e lei girava su se stessa, felice, con il cestino in mano.",
+      "start": 54.75,
+      "end": 60.95,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "Era così contenta dei suoi fiori che cominciò a intrecciarli in una coroncina profumata per la nonna, fiore dopo fiore.",
+      "start": 61.4,
+      "end": 69.4
+     },
+     {
+      "t": "Intanto il lupo, svelto svelto, correva lungo il sentiero corto verso la casetta della nonna, con la lingua fuori e le zampe che facevano pat-pat sulle foglie secche.",
+      "start": 69.85,
+      "end": 80.4
+     },
+     {
+      "t": "Voleva arrivare prima della bambina, per farle una brutta sorpresa.",
+      "start": 80.85,
+      "end": 85.77
+     }
+    ],
+    "en": [
+     {
+      "t": "The wolf smiled sweetly and said: \"What lovely flowers there are in that meadow over there!",
+      "start": 0.6,
+      "end": 6.77
+     },
+     {
+      "t": "Why don't you pick a little bunch for your grandma?",
+      "start": 7.22,
+      "end": 10.18
+     },
+     {
+      "t": "She will love them.\"",
+      "start": 10.62,
+      "end": 12.43
+     },
+     {
+      "t": "Little Red Riding Hood looked at the meadow full of white daisies, red poppies and blue bluebells, and thought it was a wonderful idea.",
+      "start": 12.88,
+      "end": 21.9
+     },
+     {
+      "t": "\"Oh, what marvellous flowers!\" she said, and ran to pick them one by one: one flower for Grandma, one flower for Mummy, one for herself.",
+      "start": 22.35,
+      "end": 31.95
+     },
+     {
+      "t": "\"This one is yellow like the sun, this one is red like my little hood!\"",
+      "start": 32.4,
+      "end": 37.1
+     },
+     {
+      "t": "She laughed and sang, and did not notice the time going by.",
+      "start": 37.55,
+      "end": 41.65
+     },
+     {
+      "t": "She also picked up a feather dropped by a little bird and tucked it behind her ear, like an explorer's hat.",
+      "start": 42.1,
+      "end": 48.95
+     },
+     {
+      "t": "Then she saw a line of ants carrying a crumb and greeted them: \"Good work!\"",
+      "start": 49.4,
+      "end": 54.45
+     },
+     {
+      "t": "The butterflies fluttered around her and she twirled round, happy, basket in hand.",
+      "start": 54.9,
+      "end": 60.47,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "She was so pleased with her flowers that she began weaving them into a sweet-smelling crown for Grandma, flower after flower.",
+      "start": 60.92,
+      "end": 69.42
+     },
+     {
+      "t": "Meanwhile the wolf, quick as quick, ran along the short path towards Grandma's cottage, his tongue hanging out and his paws going pat-pat on the dry leaves.",
+      "start": 69.87,
+      "end": 80.12
+     },
+     {
+      "t": "He wanted to get there before the little girl, to give her a nasty surprise.",
+      "start": 80.57,
+      "end": 85.47
+     }
+    ]
+   },
+   "camera": {
+    "type": "kenburns",
+    "from": {
+     "scale": 1.0,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.12,
+     "x": 0,
+     "y": -0.03
+    }
+   }
+  },
+  {
+   "id": "04",
+   "layers": [
+    {
+     "image": "scenes/04/back.webp",
+     "depth": 0.3
+    },
+    {
+     "image": "scenes/04/back2.webp",
+     "depth": 0.3,
+     "hidden": true
+    }
+   ],
+   "audio": {
+    "it": "audio/it/04.m4a",
+    "en": "audio/en/04.m4a"
+   },
+   "text": {
+    "it": [
+     {
+      "t": "Mentre la bambina raccoglieva i fiori, il lupo arrivò alla casetta con le persiane azzurre e bussò piano: toc, toc.",
+      "start": 0.6,
+      "end": 7.9
+     },
+     {
+      "t": "\"Chi è?\", chiese la nonna dal suo letto, dove riposava con gli occhiali sul naso.",
+      "start": 8.35,
+      "end": 13.35
+     },
+     {
+      "t": "\"Sono io, Cappuccetto Rosso!\", disse il lupo con una vocina sottile.",
+      "start": 13.8,
+      "end": 18.65
+     },
+     {
+      "t": "\"Ti porto pane e marmellata!\"",
+      "start": 19.1,
+      "end": 21.93
+     },
+     {
+      "t": "La povera nonna, che ci sentiva poco, lo fece entrare.",
+      "start": 22.38,
+      "end": 26.5
+     },
+     {
+      "t": "Ma il lupo non le fece niente di male: la prese delicatamente per mano, la accompagnò fino al grande armadio e la fece nascondere lì dentro tra le coperte morbide.",
+      "start": 26.95,
+      "end": 37.9
+     },
+     {
+      "t": "\"Zitta zitta, nonnina\", ringhiò piano, e chiuse l'anta.",
+      "start": 38.35,
+      "end": 42.17
+     },
+     {
+      "t": "Poi si mise in testa la cuffia della nonna, si infilò sotto le coperte del suo letto e aspettò, con solo il muso lungo che spuntava dal cuscino.",
+      "start": 42.62,
+      "end": 52.0
+     },
+     {
+      "t": "Sistemò bene gli occhiali della nonna sul naso per sembrare più convincente, ma erano troppo piccoli e gli scivolavano giù.",
+      "start": 52.45,
+      "end": 60.22
+     },
+     {
+      "t": "\"Uffa!\", brontolò piano, rimettendoli a posto.",
+      "start": 60.67,
+      "end": 64.1
+     },
+     {
+      "t": "Poi tirò la coperta fin sopra le orecchie e fece finta di dormire, russando forte: \"Ronf, ronf!\"",
+      "start": 64.55,
+      "end": 71.2,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "Dall'armadio la nonna sentiva tutto e stringeva le coperte, un po' preoccupata ma coraggiosa: sapeva che la sua nipotina sarebbe arrivata presto.",
+      "start": 71.65,
+      "end": 81.17
+     }
+    ],
+    "en": [
+     {
+      "t": "While the little girl was picking flowers, the wolf reached the cottage with the blue shutters and knocked softly: knock, knock.",
+      "start": 0.6,
+      "end": 8.5
+     },
+     {
+      "t": "\"Who is it?\" asked Grandma from her bed, where she was resting with her glasses on her nose.",
+      "start": 8.95,
+      "end": 14.95
+     },
+     {
+      "t": "\"It is me, Little Red Riding Hood!\" said the wolf in a thin little voice.",
+      "start": 15.4,
+      "end": 20.25
+     },
+     {
+      "t": "\"I bring you bread and jam!\"",
+      "start": 20.7,
+      "end": 22.82
+     },
+     {
+      "t": "Poor Grandma, who did not hear very well, let him in.",
+      "start": 23.27,
+      "end": 27.02
+     },
+     {
+      "t": "But the wolf did her no harm at all: he gently took her hand, led her to the big wardrobe and hid her inside among the soft blankets.",
+      "start": 27.47,
+      "end": 36.5
+     },
+     {
+      "t": "\"Hush, hush, granny,\" he growled quietly, and closed the door.",
+      "start": 36.95,
+      "end": 41.32
+     },
+     {
+      "t": "Then he put Grandma's nightcap on his head, slipped under the blankets of her bed and waited, with only his long snout peeking out from the pillow.",
+      "start": 41.77,
+      "end": 50.9
+     },
+     {
+      "t": "He settled Grandma's glasses on his nose to look more convincing, but they were too small and kept sliding down.",
+      "start": 51.35,
+      "end": 59.15
+     },
+     {
+      "t": "\"Ugh!\" he grumbled softly, pushing them back up.",
+      "start": 59.6,
+      "end": 63.37
+     },
+     {
+      "t": "Then he pulled the blanket right over his ears and pretended to sleep, snoring loudly: \"Snore, snore!\"",
+      "start": 63.82,
+      "end": 71.0,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "From inside the wardrobe Grandma heard everything and clutched the blankets, a little worried but brave: she knew her granddaughter would arrive soon.",
+      "start": 71.45,
+      "end": 80.7
+     }
+    ]
+   },
+   "camera": {
+    "type": "kenburns",
+    "from": {
+     "scale": 1.1,
+     "x": -0.03,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.1,
+     "x": 0.03,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "05",
+   "layers": [
+    {
+     "image": "scenes/05/back.webp",
+     "depth": 0.3
+    },
+    {
+     "image": "scenes/05/back2.webp",
+     "depth": 0.3,
+     "hidden": true
+    }
+   ],
+   "audio": {
+    "it": "audio/it/05.m4a",
+    "en": "audio/en/05.m4a"
+   },
+   "text": {
+    "it": [
+     {
+      "t": "Dopo poco arrivò Cappuccetto Rosso con il suo mazzetto di fiori.",
+      "start": 0.6,
+      "end": 5.12
+     },
+     {
+      "t": "\"Nonna, sono io!\", disse entrando.",
+      "start": 5.58,
+      "end": 8.4
+     },
+     {
+      "t": "Ma quando guardò il letto, si fermò sorpresa.",
+      "start": 8.85,
+      "end": 12.33
+     },
+     {
+      "t": "\"Nonna, che occhi grandi che hai!\", disse.",
+      "start": 12.78,
+      "end": 15.8
+     },
+     {
+      "t": "\"È per vederti meglio, cara mia\", rispose il lupo con la voce rauca.",
+      "start": 16.25,
+      "end": 20.93
+     },
+     {
+      "t": "\"Nonna, che orecchie grandi che hai!\"",
+      "start": 21.38,
+      "end": 24.28
+     },
+     {
+      "t": "\"È per sentirti meglio, cara mia.\"",
+      "start": 24.73,
+      "end": 27.65
+     },
+     {
+      "t": "\"Nonna, che denti grandi che hai!\"",
+      "start": 28.1,
+      "end": 31.0
+     },
+     {
+      "t": "\"È per... ehm... per mangiare meglio la marmellata!\", disse il lupo, aprendo la bocca.",
+      "start": 31.45,
+      "end": 36.45
+     },
+     {
+      "t": "Cappuccetto Rosso fece un passetto indietro, perché quel sorriso le faceva un po' paura.",
+      "start": 36.9,
+      "end": 42.73
+     },
+     {
+      "t": "Strinse forte il manico del cestino e guardò verso la porta: era rimasta socchiusa, e da lì entrava un raggio di sole.",
+      "start": 43.18,
+      "end": 51.33
+     },
+     {
+      "t": "\"Nonna, ma che voce strana che hai oggi!\", disse piano.",
+      "start": 51.78,
+      "end": 55.65
+     },
+     {
+      "t": "\"Sarà il raffreddore\", rispose il lupo tossendo: \"Cof, cof!\"",
+      "start": 56.1,
+      "end": 60.38
+     },
+     {
+      "t": "La bambina non sapeva cosa fare, e il suo cuore batteva forte: tum, tum, tum.",
+      "start": 60.83,
+      "end": 66.3
+     },
+     {
+      "t": "Meno male che proprio allora, nel bosco lì vicino, il taglialegna stava tagliando la legna e sentì quelle voci strane.",
+      "start": 66.75,
+      "end": 74.5
+     },
+     {
+      "t": "Proprio in quel momento si sentì un rumore forte alla porta: bum, bum, bum!",
+      "start": 74.95,
+      "end": 80.43,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "Qualcuno bussava con forza, e una voce buona gridò: \"Aprite!",
+      "start": 80.88,
+      "end": 85.5
+     },
+     {
+      "t": "Sono il taglialegna!\"",
+      "start": 85.95,
+      "end": 88.15
+     },
+     {
+      "t": "Il lupo drizzò le orecchie, spaventato: il suo brutto piano stava andando in fumo.",
+      "start": 88.6,
+      "end": 94.23
+     }
+    ],
+    "en": [
+     {
+      "t": "Soon Little Red Riding Hood arrived with her little bunch of flowers.",
+      "start": 0.6,
+      "end": 5.42
+     },
+     {
+      "t": "\"Grandma, it is me!\" she said, coming in.",
+      "start": 5.88,
+      "end": 9.05
+     },
+     {
+      "t": "But when she looked at the bed, she stopped in surprise.",
+      "start": 9.5,
+      "end": 13.0
+     },
+     {
+      "t": "\"Grandma, what big eyes you have!\" she said.",
+      "start": 13.45,
+      "end": 16.7
+     },
+     {
+      "t": "\"All the better to see you with, my dear,\" answered the wolf in a hoarse voice.",
+      "start": 17.15,
+      "end": 21.9
+     },
+     {
+      "t": "\"Grandma, what big ears you have!\"",
+      "start": 22.35,
+      "end": 25.15
+     },
+     {
+      "t": "\"All the better to hear you with, my dear.\"",
+      "start": 25.6,
+      "end": 28.37
+     },
+     {
+      "t": "\"Grandma, what big teeth you have!\"",
+      "start": 28.82,
+      "end": 31.62
+     },
+     {
+      "t": "\"All the better to... um... to eat the jam with!\" said the wolf, opening his mouth wide.",
+      "start": 32.08,
+      "end": 38.05
+     },
+     {
+      "t": "Little Red Riding Hood took a little step back, because that smile frightened her a little.",
+      "start": 38.5,
+      "end": 44.15
+     },
+     {
+      "t": "She gripped the basket handle tight and glanced at the door: it stood ajar, and a ray of sunshine came through.",
+      "start": 44.6,
+      "end": 51.9
+     },
+     {
+      "t": "\"Grandma, what a strange voice you have today!\" she said quietly.",
+      "start": 52.35,
+      "end": 56.73
+     },
+     {
+      "t": "\"It must be my cold,\" answered the wolf, coughing: \"Cough, cough!\"",
+      "start": 57.18,
+      "end": 61.73
+     },
+     {
+      "t": "The little girl did not know what to do, and her heart beat fast: thump, thump, thump.",
+      "start": 62.18,
+      "end": 67.85
+     },
+     {
+      "t": "Luckily, just then, in the nearby wood, the woodcutter was chopping wood and heard those strange voices.",
+      "start": 68.3,
+      "end": 75.15
+     },
+     {
+      "t": "Just at that moment there came a loud noise at the door: bang, bang, bang!",
+      "start": 75.6,
+      "end": 80.7,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "Someone was knocking hard, and a kind voice shouted: \"Open up!",
+      "start": 81.15,
+      "end": 85.75
+     },
+     {
+      "t": "I am the woodcutter!\"",
+      "start": 86.2,
+      "end": 88.23
+     },
+     {
+      "t": "The wolf pricked up his ears, frightened: his naughty plan was going up in smoke.",
+      "start": 88.67,
+      "end": 94.08
+     }
+    ]
+   },
+   "camera": {
+    "type": "kenburns",
+    "from": {
+     "scale": 1.0,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.12,
+     "x": 0,
+     "y": -0.03
+    }
+   }
+  },
+  {
+   "id": "06",
+   "layers": [
+    {
+     "image": "scenes/06/back.webp",
+     "depth": 0.3
+    },
+    {
+     "image": "scenes/06/back2.webp",
+     "depth": 0.3,
+     "hidden": true
+    }
+   ],
+   "audio": {
+    "it": "audio/it/06.m4a",
+    "en": "audio/en/06.m4a"
+   },
+   "text": {
+    "it": [
+     {
+      "t": "Il taglialegna, un uomo grande e buono con la camicia a quadri e l'ascia sulla spalla, aveva visto il lupo entrare nella casetta e aveva capito tutto.",
+      "start": 0.6,
+      "end": 10.1
+     },
+     {
+      "t": "Aprì la porta con un colpo e gridò con voce forte: \"Vieni fuori, lupo cattivo!\"",
+      "start": 10.55,
+      "end": 16.4
+     },
+     {
+      "t": "Il lupo saltò giù dal letto più veloce di un lampo, corse fuori dalla finestra aperta e scappò nel bosco buio, con la cuffia della nonna ancora in testa.",
+      "start": 16.85,
+      "end": 27.02
+     },
+     {
+      "t": "Corse tra gli alberi, saltò sopra i cespugli e sparì nella foresta, e da quel giorno nessuno lo vide mai più da quelle parti.",
+      "start": 27.47,
+      "end": 35.77
+     },
+     {
+      "t": "Cappuccetto Rosso corse ad aprire l'armadio e la nonna uscì fuori ridendo, con le coperte intorno alle spalle.",
+      "start": 36.22,
+      "end": 43.45
+     },
+     {
+      "t": "\"Nonnina!\", gridò la bambina, abbracciandola forte.",
+      "start": 43.9,
+      "end": 47.47
+     },
+     {
+      "t": "\"Stai bene!\"",
+      "start": 47.92,
+      "end": 49.52
+     },
+     {
+      "t": "La nonna si mise la sua coroncina di fiori e rise di gioia.",
+      "start": 49.97,
+      "end": 54.4
+     },
+     {
+      "t": "Poi tirò fuori dal cassetto tre cucchiaini e aprì il vasetto di marmellata: era ora di fare merenda tutti insieme!",
+      "start": 54.85,
+      "end": 62.4
+     },
+     {
+      "t": "Il taglialegna sorrise e disse: \"Tutto è bene quel che finisce bene.",
+      "start": 62.85,
+      "end": 67.72
+     },
+     {
+      "t": "E adesso merenda per tutti!\"",
+      "start": 68.17,
+      "end": 70.77
+     },
+     {
+      "t": "Sedettero intorno al tavolo e mangiarono pane e marmellata, mentre Cappuccetto Rosso raccontava tutto: il lupo nel bosco, i fiori del prato e la coroncina intrecciata.",
+      "start": 71.22,
+      "end": 82.05,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "\"Sei stata coraggiosa\", disse il taglialegna.",
+      "start": 82.5,
+      "end": 85.95
+     },
+     {
+      "t": "\"Ma ricorda: la prossima volta, resta sempre sul sentiero!\"",
+      "start": 86.4,
+      "end": 90.75
+     }
+    ],
+    "en": [
+     {
+      "t": "The woodcutter, a big kind man with a checked shirt and an axe on his shoulder, had seen the wolf go into the cottage and had understood everything.",
+      "start": 0.6,
+      "end": 9.4
+     },
+     {
+      "t": "He pushed the door open and shouted in a strong voice: \"Come out, wicked wolf!\"",
+      "start": 9.85,
+      "end": 15.18
+     },
+     {
+      "t": "The wolf jumped out of bed faster than lightning, rushed out of the open window and fled into the dark wood, with Grandma's nightcap still on his head.",
+      "start": 15.62,
+      "end": 25.45
+     },
+     {
+      "t": "He ran between the trees, jumped over the bushes and disappeared into the forest, and from that day on nobody ever saw him around there again.",
+      "start": 25.9,
+      "end": 35.27
+     },
+     {
+      "t": "Little Red Riding Hood ran to open the wardrobe and Grandma came out laughing, with blankets round her shoulders.",
+      "start": 35.72,
+      "end": 43.35
+     },
+     {
+      "t": "\"Granny!\" cried the little girl, hugging her tight.",
+      "start": 43.8,
+      "end": 47.2
+     },
+     {
+      "t": "\"You are all right!\"",
+      "start": 47.65,
+      "end": 49.45
+     },
+     {
+      "t": "Grandma put on her flower crown and laughed with joy.",
+      "start": 49.9,
+      "end": 53.7
+     },
+     {
+      "t": "Then she took three little spoons from the drawer and opened the jam jar: it was time for a snack all together!",
+      "start": 54.15,
+      "end": 61.32
+     },
+     {
+      "t": "The woodcutter smiled and said: \"All is well that ends well.",
+      "start": 61.77,
+      "end": 66.2
+     },
+     {
+      "t": "And now a snack for everyone!\"",
+      "start": 66.65,
+      "end": 69.05
+     },
+     {
+      "t": "They sat round the table and ate bread and jam, while Little Red Riding Hood told them everything: the wolf in the wood, the meadow flowers and the woven crown.",
+      "start": 69.5,
+      "end": 79.88,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "\"You were brave,\" said the woodcutter.",
+      "start": 80.33,
+      "end": 83.0
+     },
+     {
+      "t": "\"But remember: next time, always stay on the path!\"",
+      "start": 83.45,
+      "end": 87.12
+     }
+    ]
+   },
+   "camera": {
+    "type": "kenburns",
+    "from": {
+     "scale": 1.1,
+     "x": -0.03,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.1,
+     "x": 0.03,
+     "y": 0
+    }
+   }
+  },
+  {
+   "id": "07",
+   "layers": [
+    {
+     "image": "scenes/07/back.webp",
+     "depth": 0.3
+    },
+    {
+     "image": "scenes/07/back2.webp",
+     "depth": 0.3,
+     "hidden": true
+    }
+   ],
+   "audio": {
+    "it": "audio/it/07.m4a",
+    "en": "audio/en/07.m4a"
+   },
+   "text": {
+    "it": [
+     {
+      "t": "Quella sera la casetta della nonna era piena di calore e di buone cose.",
+      "start": 0.6,
+      "end": 5.62
+     },
+     {
+      "t": "Mangiarono insieme pane e marmellata di fragole, bevvero latte caldo e risero tanto, mentre fuori il sole scendeva piano dietro gli alberi.",
+      "start": 6.08,
+      "end": 15.27
+     },
+     {
+      "t": "Il taglialegna salutò tutti e tornò a casa sua fischiettando, e la mamma di Cappuccetto Rosso arrivò a prendere la bambina, abbracciando forte la nonna.",
+      "start": 15.72,
+      "end": 25.42
+     },
+     {
+      "t": "\"Domani tornerò a trovarti\", promise Cappuccetto Rosso, \"e resterò sempre sul sentiero!",
+      "start": 25.87,
+      "end": 31.9
+     },
+     {
+      "t": "E ti porterò un'altra coroncina di fiori.\"",
+      "start": 32.35,
+      "end": 35.72
+     },
+     {
+      "t": "La nonna la baciò sulla fronte e le regalò un nastrino rosso per i capelli.",
+      "start": 36.17,
+      "end": 41.38
+     },
+     {
+      "t": "Sulla strada del ritorno, la bambina teneva stretta la mano della mamma e guardava le prime stelle accendersi nel cielo.",
+      "start": 41.82,
+      "end": 49.88
+     },
+     {
+      "t": "A casa si lavò i dentini, si mise il pigiama e si infilò nel lettino, ripensando alla giornata.",
+      "start": 50.32,
+      "end": 56.87,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "Poi la mamma spense la luce e la luna entrò dalla finestra a farle compagnia.",
+      "start": 57.32,
+      "end": 62.72
+     },
+     {
+      "t": "E adesso chiudi gli occhi anche tu.",
+      "start": 63.17,
+      "end": 66.02
+     },
+     {
+      "t": "Buonanotte.",
+      "start": 66.47,
+      "end": 68.25,
+      "cues": [
+       {
+        "action": "tint",
+        "color": "202048",
+        "amount": 0.3,
+        "duration": 4
+       }
+      ]
+     }
+    ],
+    "en": [
+     {
+      "t": "That evening Grandma's cottage was full of warmth and good things.",
+      "start": 0.6,
+      "end": 5.07
+     },
+     {
+      "t": "They ate bread and strawberry jam together, drank warm milk and laughed a lot, while outside the sun slowly went down behind the trees.",
+      "start": 5.52,
+      "end": 14.52
+     },
+     {
+      "t": "The woodcutter said goodbye to everyone and walked home whistling, and Little Red Riding Hood's mother came to fetch the little girl, hugging Grandma tight.",
+      "start": 14.97,
+      "end": 24.88
+     },
+     {
+      "t": "\"Tomorrow I will come and see you again,\" promised Little Red Riding Hood, \"and I will always stay on the path!",
+      "start": 25.32,
+      "end": 32.25
+     },
+     {
+      "t": "And I will bring you another flower crown.\"",
+      "start": 32.7,
+      "end": 35.77
+     },
+     {
+      "t": "Grandma kissed her forehead and gave her a red ribbon for her hair.",
+      "start": 36.22,
+      "end": 40.8
+     },
+     {
+      "t": "On the way home, the little girl held her mother's hand tight and watched the first stars light up the sky.",
+      "start": 41.25,
+      "end": 48.0
+     },
+     {
+      "t": "At home she brushed her little teeth, put on her pyjamas and slipped into bed, thinking back over the day.",
+      "start": 48.45,
+      "end": 55.32,
+      "cues": [
+       {
+        "layer": "back2",
+        "action": "fadeIn",
+        "duration": 2.5
+       }
+      ]
+     },
+     {
+      "t": "Then her mother switched off the light and the moon came through the window to keep her company.",
+      "start": 55.77,
+      "end": 61.27
+     },
+     {
+      "t": "And now you close your eyes too.",
+      "start": 61.73,
+      "end": 64.08
+     },
+     {
+      "t": "Goodnight.",
+      "start": 64.53,
+      "end": 66.15,
+      "cues": [
+       {
+        "action": "tint",
+        "color": "202048",
+        "amount": 0.3,
+        "duration": 4
+       }
+      ]
+     }
+    ]
+   },
+   "camera": {
+    "type": "kenburns",
+    "from": {
+     "scale": 1.0,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.12,
+     "x": 0,
+     "y": -0.03
+    }
+   }
+  }
+ ],
+ "minutes": 10
+}
